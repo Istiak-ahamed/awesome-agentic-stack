@@ -1,0 +1,72 @@
+name: Submit a Resource
+description: Propose a new MCP server, A2A tool, agent framework, free LLM API, eval harness, or security resource.
+title: "[Resource]: "
+labels: ["resource-submission", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit a verified resource for inclusion in `awesome-agentic-stack`.
+        Prefer a direct PR? Edit `data/entries.json` and run `python scripts/build_readme.py` (see `CONTRIBUTING.md`).
+
+  - type: input
+    id: name
+    attributes:
+      label: Resource Name
+      description: Official project or repository name.
+      placeholder: "e.g., Model Context Protocol Inspector"
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: Canonical HTTPS URL
+      description: Direct link to the GitHub repository, official docs, or specification (no affiliate or tracking params).
+      placeholder: "https://github.com/modelcontextprotocol/inspector"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - "Free & Low-Cost LLM APIs / Routers"
+        - "MCP Servers — Core & Developer Tools"
+        - "MCP Servers — Productivity, SaaS & Media"
+        - "MCP Clients, Hosts, Inspector & SDKs"
+        - "Agent-to-Agent (A2A) & Multi-Agent Protocols"
+        - "Agent Frameworks & Orchestration"
+        - "Evaluation, Benchmarks & Observability"
+        - "Agent Security, Guardrails & Red-Teaming"
+        - "Official Specs, Papers & Learning Resources"
+    validations:
+      required: true
+
+  - type: input
+    id: description
+    attributes:
+      label: One-Line Description (<= 140 chars)
+      description: Objective, concise summary without marketing fluff or emojis.
+      placeholder: "Visual testing and debugging tool for MCP servers."
+    validations:
+      required: true
+
+  - type: input
+    id: tags
+    attributes:
+      label: Tags (comma-separated, up to 5)
+      placeholder: "mcp, inspector, debugging, typescript"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Submission Checklist
+      options:
+        - label: The URL is live (HTTP 200) and not a duplicate of an existing entry.
+          required: true
+        - label: The description is objective and under 140 characters.
+          required: true

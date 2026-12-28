@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+.pytest_cache/
+tmp/
+
+# Local tooling & workspace configs
+AGENTS.md
+GEMINI.md
+CLAUDE.md
+.agents/
+.agent/
+_agents/
+_agent/
+.gemini/
+.claude/
+.cursor/

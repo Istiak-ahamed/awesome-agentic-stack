@@ -1,0 +1,175 @@
+# awesome-agentic-stack
+
+> A curated, auto-validated directory of 937 MCP servers, A2A tools, AI agent frameworks, free LLM APIs, eval harnesses, and agent security resources.
+
+- Repository: https://github.com/Istiak-ahamed/awesome-agentic-stack
+- Web Directory: https://istiak-ahamed.github.io/awesome-agentic-stack/
+- Structured JSON: https://github.com/Istiak-ahamed/awesome-agentic-stack/blob/main/data/entries.json
+- Last Updated: 2026-12-28
+
+## Categories
+
+- Free & Low-Cost LLM APIs / Routers: 64 entries
+- MCP Servers — Core & Developer Tools: 197 entries
+- MCP Servers — Productivity, SaaS & Media: 169 entries
+- MCP Clients, Hosts, Inspector & SDKs: 88 entries
+- Agent-to-Agent (A2A) & Multi-Agent Protocols: 64 entries
+- Agent Frameworks & Orchestration: 118 entries
+- Evaluation, Benchmarks & Observability: 88 entries
+- Agent Security, Guardrails & Red-Teaming: 74 entries
+- Official Specs, Papers & Learning Resources: 75 entries
+
+## Top Resources by Category
+
+### Free & Low-Cost LLM APIs / Routers
+- [AdapterSpot](https://adapterspot.com/en/api): Read power adapter labels from a photo: voltage, current, wattage, plug and polarity as JSON.
+- [Agnost AI](https://docs.agnost.ai/developer-resources): Capture AI agent conversations and traces, then query evals, datasets, experiments and tool errors.
+- [AI Economics Tools](https://piszczek.pl/tools/api): Token cost, LLM energy, agent-hour and Proof-Adjusted Autonomy calculators by Michał Piszczek.
+- [AI For Thai](https://aiforthai.in.th/index.php): Free Various Thai AI API.
+- [AI Model Retirement Registry](https://deadlinefix.com/ai-model-retirement): Shutdown dates and replacements for OpenAI, Anthropic, Gemini and Azure model IDs as one JSON file.
+- [AI Rate Card](https://airatecard.com/docs): Daily-checked AI model API prices from 120+ providers, price history and cost estimates.
+- [AI Stupid Level](https://aistupidlevel.info/api-docs): Benchmark scores, rankings and drift data for major LLM APIs, re-measured on a fixed schedule.
+- [AnswerLine](https://answerline.dev/docs): ChatGPT, Gemini, Copilot, AI Mode and Google Search/News results as structured JSON.
+- [apfel](https://github.com/Arthur-Ficial/apfel): The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive chat — all on-device via Apple Intelligence. No API.
+- [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent): Local-first CLI and TUI coding agent that runs open-weight models entirely on your machine via a llama.cpp fork. !GitHub Repo stars.
+- [Audexum](https://audexum.com/docs): Speech-to-text in 25 languages and text-to-speech with 43 voices in 32 languages.
+- [Autelica Capture QA](https://app.autelica.com/check/docs/api): Scores multi-camera robot-learning video per second as usable or unusable, with a free tier.
+- [awesome-freellm-apis](https://github.com/open-free-llm-api/awesome-freellm-apis): 250+ free LLM APIs & free API keys from 21 providers — synced daily, probed every 3 days, manually reviewed. Real rate limits, credit-card.
+- [bifrost](https://github.com/maximhq/bifrost): Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for.
+- [BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge): Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming.
+
+### MCP Servers — Core & Developer Tools
+- [1mcp/agent](https://github.com/1mcp-app/agent): Aggregates multiple MCP servers into one unified server.
+- [2s-io/sdk](https://github.com/2s-io/sdk): ![2s-io/sdk MCP server](https://glama.ai/mcp/servers/2s-io/sdk) - Pay-per-call x402 API: geocoding, weather, earthquakes, patents, US case.
+- [8randonpickart5/alderpost-mcp](https://github.com/8randonpickart5/alderpost-mcp): ![alderpost-mcp MCP server](https://glama.ai/mcp/servers/8randonpickart5/alderpost-mcp) - Intelligence endpoints for security, company.
+- [@neoninnovationlab/neon-mcp-gateway](https://github.com/neoninnovationlab/neon-mcp-gateway): ![neoninnovationlab/neon-mcp-gateway MCP server](https://glama.ai/mcp/servers/neoninnovationlab/neon-mcp-gateway) - Edge firewall for.
+- [accessproofhq/accessproof-fix](https://github.com/accessproofhq/accessproof-fix): ![accessproofhq/accessproof-fix MCP server](https://glama.ai/mcp/servers/accessproofhq/accessproof-fix) - Scans pages in real Chromium.
+- [actimod/onaa-protocol](https://github.com/actimod/onaa-protocol): ![actimod/onaa-protocol MCP server](https://glama.ai/mcp/servers/actimod/onaa-protocol) - Find stores where AI agents reach checkout.
+- [activeing123/mcptoon](https://github.com/activeing123/mcptoon): ![activeing123/mcptoon MCP server](https://glama.ai/mcp/servers/activeing123/mcptoon) - Connect AI agents to MCP servers from one config.
+- [adw0rd/awesome-mcp-tools-mcp](https://github.com/adw0rd/awesome-mcp-tools-mcp): ![adw0rd/awesome-mcp-tools-mcp MCP server](https://glama.ai/mcp/servers/adw0rd/awesome-mcp-tools-mcp) - Search the awesome-mcp.tools.
+- [Aganium/agenium](https://github.com/Aganium/agenium): Bridge MCP servers to the agent:// network so other agents can discover and call their tools, with DNS-like identity, mTLS, trust scores.
+- [agentbodegastore/agentbodega](https://github.com/agentbodegastore/agentbodega): ![agentbodega MCP server](https://glama.ai/mcp/servers/agentbodegastore/agentbodega) - Live catalog of x402-payable HTTP tools from.
+- [AgentHotspot](https://github.com/AgentHotspot/agenthotspot-mcp): Search, integrate and monetize MCP connectors on the AgentHotspot marketplace.
+- [aidevelopers2/remoteopenclaw-mcp](https://github.com/aidevelopers2/remoteopenclaw-mcp): ![aidevelopers2/remoteopenclaw-mcp MCP server](https://glama.ai/mcp/servers/aidevelopers2/remoteopenclaw-mcp) - Search the Remote OpenClaw.
+- [AIsa-public/AIsa-mcp-server](https://github.com/AIsa-public/AIsa-mcp-server): ![AIsa-public/AIsa-mcp-server MCP server](https://glama.ai/mcp/servers/AIsa-public/AIsa-mcp-server) - Search, inspect and run data APIs.
+- [ajibadedapo/flowproof-mcp](https://github.com/ajibadedapo/flowproof-mcp): ![ajibadedapo/flowproof-mcp MCP server](https://glama.ai/mcp/servers/ajibadedapo/flowproof-mcp) - Run reproducible Nextflow bioinformatics.
+- [Alepha188838884/context-firewall](https://github.com/Alepha188838884/context-firewall): ![Alepha188838884/context-firewall MCP server](https://glama.ai/mcp/servers/Alepha188838884/context-firewall) - Local MCP proxy that.
+
+### MCP Servers — Productivity, SaaS & Media
+- [8enSmith/mcp-open-library](https://github.com/8enSmith/mcp-open-library): Search for book information via the Open Library API.
+- [abhiemj/manim-mcp-server](https://github.com/abhiemj/manim-mcp-server): Generate animations locally using Manim.
+- [AceDataCloud/MCPFlux](https://github.com/AceDataCloud/FluxMCP): ![AceDataCloud/MCPFlux MCP server](https://glama.ai/mcp/servers/AceDataCloud/MCPFlux) - Flux image generation and editing from Black.
+- [AceDataCloud/MCPNanoBanana](https://github.com/AceDataCloud/MCPNanoBanana): ![AceDataCloud/MCPNanoBanana MCP server](https://glama.ai/mcp/servers/AceDataCloud/MCPNanoBanana) - Nano Banana image generation and.
+- [AceDataCloud/MCPSeedream](https://github.com/AceDataCloud/SeedreamMCP): ![AceDataCloud/MCPSeedream MCP server](https://glama.ai/mcp/servers/AceDataCloud/MCPSeedream) - ByteDance Seedream image generation and.
+- [AETumiApp/aetumi-mcp](https://github.com/AETumiApp/aetumi-mcp): ![AETumiApp/aetumi-mcp MCP server](https://glama.ai/mcp/servers/AETumiApp/aetumi-mcp) - AETumi MCP — gateway for AI coding assistants.
+- [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp): Connect AI assistants to Blender.
+- [AIDataNordic/alexandria-mcp](https://github.com/AIDataNordic/alexandria-mcp): ![AIDataNordic/alexandria-mcp MCP server](https://glama.ai/mcp/servers/AIDataNordic/alexandria-mcp) - Semantic search over classical.
+- [aidc2026ai-melon/aidc-ai-mcp](https://github.com/aidc2026ai-melon/aidc-ai-mcp): ![aidc2026ai-melon/aidc-ai-mcp MCP server](https://glama.ai/mcp/servers/aidc2026ai-melon/aidc-ai-mcp) - Deterministic AI data-center.
+- [albertnahas/icogenie-mcp](https://github.com/albertnahas/icogenie-mcp): ![icogenie-mcp MCP server](https://glama.ai/mcp/servers/@albertnahas/icogenie-mcp) - Generate SVG icons from text descriptions with.
+- [alexzavialov/travel-art-mcp](https://github.com/alexzavialov/travel-art-mcp): ![travel-art-mcp MCP server](https://glama.ai/mcp/servers/alexzavialov/travel-art-mcp) - Art-tourism data: biennales (Venice, Whitney).
+- [aliafsahnoudeh/shahnameh-mcp-server](https://github.com/aliafsahnoudeh/shahnameh-mcp-server): Access the Shahnameh (Book of Kings), Ferdowsi's Persian epic poem, including sections, verses and explanations.
+- [ant-dev-lab/nightmarquee-mcp](https://github.com/ant-dev-lab/nightmarquee-mcp): ![ant-dev-lab/nightmarquee-mcp MCP server](https://glama.ai/mcp/servers/ant-dev-lab/nightmarquee-mcp) - Art-directed website prompts as.
+- [arikusi/nakkas](https://github.com/arikusi/nakkas): ![nakkas MCP server](https://glama.ai/mcp/servers/arikusi/nakkas) - SVG art engine controlled through JSON config: CSS keyframe and SMIL.
+- [Armulee/ai-gateway-mcp](https://github.com/Armulee/ai-gateway-mcp): ![Armulee/ai-gateway-mcp MCP server](https://glama.ai/mcp/servers/Armulee/ai-gateway-mcp) - No-markup video, image and speech generation.
+
+### MCP Clients, Hosts, Inspector & SDKs
+- [12306-mcp](https://github.com/Joooook/12306-mcp): This is a 12306 ticket search server based on the Model Context Protocol (MCP).
+- [5ire](https://github.com/nanbingxyz/5ire): 5ire is a cross-platform desktop AI assistant, MCP client. It compatible with major service providers, supports local knowledge base and.
+- [alexar76/warden](https://github.com/alexar76/warden): ![alexar76/warden MCP server](https://glama.ai/mcp/servers/alexar76/warden) - MCP security firewall: static tool-definition scanning, a.
+- [Apify MCP Server](https://apify.com/apify/actors-mcp-server): to interact with one or more Apify Actors.
+- [awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers): A curated list of Model Context Protocol (MCP) servers.
+- [brightdata-mcp](https://github.com/brightdata/brightdata-mcp): A powerful Model Context Protocol (MCP) server that provides an all-in-one solution for public web access.
+- [centralmind/gateway](https://github.com/centralmind/gateway): CLI that generates MCP tools based on your Database schema and data using AI and host as REST, MCP or MCP-SSE server.
+- [chatmcp](https://github.com/daodao97/chatmcp): ChatMCP is an AI chat client implementing the Model Context Protocol (MCP).
+- [codemirror-mcp](https://github.com/marimo-team/codemirror-mcp): CodeMirror extension that implements the Model Context Protocol (MCP) for resource mentions and prompt commands.
+- [Continue](https://github.com/continuedev/continue): vscode auto complete and chat tool (full feature support).
+- [core](https://github.com/opensumi/core): A framework helps you quickly build AI Native IDE products. MCP Client, supports Model Context Protocol (MCP) tools via MCP server.
+- [create-mcp-ts](https://github.com/stephencme/create-mcp-ts): Create a new MCP server in TypeScript, batteries included - supports user-defined templates!
+- [csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk): The official C# SDK for Model Context Protocol servers and clients. Maintained in collaboration with Microsoft.
+- [DROOdotFOO/raxol](https://github.com/DROOdotFOO/raxol/tree/master/packages/raxol_mcp): ![DROOdotFOO/raxol MCP server](https://glama.ai/mcp/servers/DROOdotFOO/raxol) - Elixir/OTP framework for MCP servers and clients that.
+- [Epistates/TurboMCP](https://github.com/Epistates/turbomcp): MCP SDK for Rust.
+
+### Agent-to-Agent (A2A) & Multi-Agent Protocols
+- [A2A Agent Plugins](https://github.com/a2aproject/agent-plugins): Official October 2026 plugin marketplace maintained by the A2A Project Team: portable Agent Plugins packages (v1.0.0, Apache 2.0) that.
+- [A2A Agent Registry on AWS](https://github.com/awslabs/a2a-agent-registry-on-aws): by @awslabs ![Stars](https://github.com/awslabs/a2a-agent-registry-on-aws) - Scalable serverless agent registry for A2A protocol.
+- [A2A Directory](https://github.com/sing1ee/a2a-directory): by @sing1ee ![Stars](https://github.com/sing1ee/a2a-directory) - A curated, multilingual directory of A2A AgentCards, servers, clients.
+- [A2A Joins the Agentic AI Foundation (AAIF)](https://aaif.io/blog/a2a-joins-aaif): Official August 2026 announcement that A2A becomes a hosted project of the Linux Foundation's Agentic AI Foundation (AAIF), placing.
+- [A2A Pages](https://a2apages.com): A free directory of A2A agents. Each agent's card is fetched and dated; a card that loads does not mean the agent works well.
+- [A2A Protocol Ships v1.0: Production-Ready Standard for Agent-to-Agent Communicat](https://a2a-protocol.org/latest/blog/2026/03/12/a2a-protocol-ships-v10-production-ready-standard-for-agent-to-agent-communication): Official March 2026 blog announcement of the v1.0 milestone by the project's Technical Steering Committee (AWS, Cisco, Google, IBM.
+- [A2A Protocol Surpasses 150 Organizations, Lands in Major Cloud Platforms, and Se](https://linuxfoundation.org/press/a2a-protocol-surpasses-150-organizations-lands-in-major-cloud-platforms-and-sees-enterprise-production-use-in-first-year): Official April 2026 Linux Foundation press release marking A2A's first anniversary: 150+ supporting organizations (AWS, Cisco, Google.
+- [A2A Registry](https://github.com/prassanna-ravishankar/a2a-registry): by @prassanna-ravishankar ![Stars](https://github.com/prassanna-ravishankar/a2a-registry) - Community-driven, open-source directory of.
+- [A2A Serve](https://github.com/a2aproject/a2a-serve): Official October 2026 companion to the A2A CLI that turns the coding agent on your machine (Claude Code, opencode, or any ACP agent) into.
+- [A2A Validation Tool](https://github.com/llmx-de/a2a-validation-tool): by @llmx-de ![Stars](https://github.com/llmx-de/a2a-validation-tool) - Cross-platform desktop app for testing & validating A2A protocol.
+- [a2a-card-validator](https://github.com/metaiio/a2a-card-validator): by @metaiio ![Stars](https://github.com/metaiio/a2a-card-validator) - Zero-dependency JavaScript library and CLI that validates Agent.
+- [a2a-compliance](https://github.com/UltraSkye/a2a-compliance): by @UltraSkye ![Stars](https://github.com/UltraSkye/a2a-compliance) - Automated compliance test kit + security audit for A2A endpoints.
+- [a2a-governance](https://github.com/ravyg/a2a-governance): by @ravyg ![Stars](https://github.com/ravyg/a2a-governance) - Runtime governance middleware for A2A agents in Go. Plugs into the official.
+- [a2a-iq-mcp](https://github.com/khoap1220-hue/a2a-iq-mcp): by @khoap1220-hue ![Stars](https://github.com/khoap1220-hue/a2a-iq-mcp) - Zero-dependency 8-dimension A2A v1.0.1 and MCP protocol.
+- [a2a-itk](https://github.com/a2aproject/a2a-itk): by @a2aproject ![Stars](https://github.com/a2aproject/a2a-itk) - Official Integration Testing Kit (ITK) for verifying cross-SDK.
+
+### Agent Frameworks & Orchestration
+- [Aeon](https://github.com/aeonfun/aeon): Autonomous agent framework that runs unattended via GitHub Actions, with self-healing skills, output quality scoring, persistent memory.
+- [AG2](https://github.com/ag2ai/ag2): AG2 (from AutoGen creators) is an open-source programming framework for building AI agents and facilitating cooperation among multiple.
+- [Agency](https://github.com/neurocult/agency): Library designed for developers eager to explore the potential of Large Language Models (LLMs) and other generative AI through a clean.
+- [agency-swarm](https://github.com/VRSEN/agency-swarm): Reliable agent framework built on top of the latest OpenAI Assistants API. !GitHub Repo stars.
+- [Agent Swarm](https://github.com/desplega-ai/agent-swarm): Self-hosted multi-agent system where a lead agent delegates tasks to specialized workers with shared memory, tools, schedules, and review.
+- [Agent Teams AI](https://github.com/777genius/agent-teams-ai): Open-source desktop orchestrator for autonomous coding-agent teams with task delegation, inter-agent messaging, Kanban, and code review.
+- [agent-manager](https://github.com/YoanWai/agent-manager): Terminal UI that runs coding-agent CLIs side by side, each in its own persistent tmux session, with live status, quick prompts, git.
+- [agent-sdk-go](https://github.com/agenticenv/agent-sdk-go): Framework for building stateful AI agents in Go. !GitHub Repo stars.
+- [AgentDock](https://github.com/AgentDock/AgentDock): Stop wrestling with countless APIs and complex integrations. AgentDock provides the open-source foundation to build, manage, and deploy.
+- [AgentField](https://github.com/Agent-Field/agentfield): Open-source infrastructure for AI backends. Kubernetes for orchestration, Okta for identity—production-ready from day one. !GitHub Repo.
+- [Agentic Context Engine](https://github.com/kayba-ai/agentic-context-engine): Self-improving agents that learn from execution feedback. LangChain integration for agents that curate their own context. !GitHub Repo stars
+- [Agentlas-OS](https://github.com/agentlas-ai/Agentlas-OS): Local-first, model-agnostic Agent Operation Environment (AOE) for building, borrowing, and orchestrating specialist agents and teams.
+- [AgentRun](https://github.com/tjmlabs/AgentRun): The easiest, and fastest way to run AI-generated Python code safely !GitHub Repo stars.
+- [AgentScope](https://github.com/agentscope-ai/agentscope): Start building LLM-empowered multi-agent applications in an easier way. !GitHub Repo stars.
+- [Agentset](https://github.com/agentset-ai/agentset): Open-source production-ready RAG platform with built-in agentic reasoning, hybrid search, and multimodal support. !GitHub Repo stars.
+
+### Evaluation, Benchmarks & Observability
+- [A1-x-Tech/mcp-google-crux](https://github.com/A1-x-Tech/mcp-google-crux): ![A1-x-Tech/mcp-google-crux MCP server](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-crux) - Google CrUX: real-user Core Web Vitals.
+- [abhishekash/spanhound](https://github.com/abhishekash/spanhound): ![abhishekash/spanhound MCP server](https://glama.ai/mcp/servers/abhishekash/spanhound) - Inspect local JSONL and OTLP JSON agent traces.
+- [adanb13/cirdan](https://github.com/adanb13/cirdan): ![adanb13/cirdan MCP server](https://glama.ai/mcp/servers/adanb13/cirdan) - Fingerprints, graphs and watches the live infrastructure an.
+- [agentkitai/agentlens](https://github.com/agentkitai/agentlens): ![agentkitai/agentlens MCP server](https://glama.ai/mcp/servers/agentkitai/agentlens) - Tamper-evident AI agent observability.
+- [AIops-tools/Endpoint-AIops](https://github.com/AIops-tools/Endpoint-AIops): ![AIops-tools/Endpoint-AIops MCP server](https://glama.ai/mcp/servers/AIops-tools/Endpoint-AIops) - Endpoint fleet operations (thin.
+- [alilxxey/openobserve-community-mcp](https://github.com/alilxxey/openobserve-community-mcp): ![alilxxey/openobserve-community-mcp MCP server](https://glama.ai/mcp/servers/alilxxey/openobserve-community-mcp) - Read-only access to.
+- [alimuratkuslu/byok-observability-mcp](https://github.com/alimuratkuslu/byok-observability-mcp): ![alimuratkuslu/byok-observability-mcp MCP server](https://github.com/alimuratkuslu/byok-observability-mcp) - Observability across.
+- [Alog/alog-mcp](https://github.com/saikiyusuke/alog-mcp): AI agent activity logging and monitoring on the Alog platform: post logs, create articles, manage social interactions and monitor agent.
+- [andreisirbu91-lab/MCPSpend](https://github.com/andreisirbu91-lab/MCPSpend): ![MCPSpend MCP server](https://glama.ai/mcp/servers/andreisirbu91-lab/MCPSpend) - Real-time cost observability for MCP tool calls: a.
+- [andrewbabu/loggly-mcp](https://github.com/andrewbabu/loggly-mcp): ![andrewbabu/loggly-mcp MCP server](https://glama.ai/mcp/servers/andrewbabu/loggly-mcp) - Read-only Loggly search and analytics with.
+- [antonio-mello-ai/mcp-redis-monitor](https://github.com/antonio-mello-ai/mcp-redis-monitor): ![antonio-mello-ai/mcp-redis-monitor MCP server](https://glama.ai/mcp/servers/antonio-mello-ai/mcp-redis-monitor) - Read-only Redis.
+- [argosvix/mcp-server](https://github.com/argosvix/mcp-server): ![argosvix/mcp-server MCP server](https://glama.ai/mcp/servers/argosvix/mcp-server) - Observability for AI agents: LLM cost, errors and.
+- [arnavranjan005/mcp-telemetry](https://github.com/arnavranjan005/mcp-telemetry): ![arnavranjan005/mcp-telemetry MCP server](https://glama.ai/mcp/servers/arnavranjan005/mcp-telemetry) - Live telemetry for MCP servers.
+- [arsentev-ai/contextburn](https://github.com/arsentev-ai/contextburn): ![arsentev-ai/contextburn MCP server](https://glama.ai/mcp/servers/arsentev-ai/contextburn) - Measures Claude Code session efficiency: the.
+- [asinha07/spoor](https://github.com/asinha07/spoor): ![asinha07/spoor MCP server](https://glama.ai/mcp/servers/asinha07/spoor) - Tells AI agents what changed across VictoriaMetrics.
+
+### Agent Security, Guardrails & Red-Teaming
+- [123Ergo/unphurl-mcp](https://github.com/123Ergo/unphurl-mcp): ![unphurl-mcp MCP server](https://glama.ai/mcp/servers/123Ergo/unphurl-mcp) - URL security signals: redirects, brand impersonation, domain.
+- [13bm/GhidraMCP](https://github.com/13bm/GhidraMCP): Ghidra plugin for binary analysis: function inspection, decompilation, memory exploration and import/export analysis.
+- [26zl/cybersec-toolkit](https://github.com/26zl/cybersec-toolkit): ![26zl/cybersec-toolkit MCP server](https://glama.ai/mcp/servers/26zl/cybersec-toolkit) - Install a large security toolset and discover.
+- [82ch/MCP-Dandan](https://github.com/82ch/MCP-Dandan): Real-time security framework for MCP servers that detects and blocks malicious agent behavior by analyzing tool call patterns and intent.
+- [Acacian/aegis](https://github.com/Acacian/aegis): ![aegis MCP server](https://glama.ai/mcp/servers/Acacian/aegis) - Policy-based governance for agent tool calls across LangChain, OpenAI.
+- [adeptus-innovatio/solvitor-mcp](https://github.com/Adeptus-Innovatio/solvitor-mcp): Reverse engineering tools from Solvitor: extract IDL files from closed-source Solana smart contracts and decompile them.
+- [aeoess/agent-passport-mcp](https://github.com/aeoess/agent-passport-mcp): ![aeoess/agent-passport-mcp MCP server](https://glama.ai/mcp/servers/aeoess/agent-passport-mcp) - Agent identity, scoped delegation and.
+- [AgentAvow/AgentAvow](https://github.com/AgentAvow/AgentAvow): ![agentgraph-co/agentgraph MCP server](https://glama.ai/mcp/servers/agentgraph-co/agentgraph) - Signed, recomputable safety scores for MCP.
+- [AgentValet/AgentValet](https://github.com/AgentValet/AgentValet): ![AgentValet/AgentValet MCP server](https://glama.ai/mcp/servers/AgentValet/AgentValet) - Identity and credential broker for MCP servers.
+- [agentward-ai/agentward](https://github.com/agentward-ai/agentward): ![agent-ward MCP server](https://glama.ai/mcp/servers/agentward-ai/agent-ward) - MCP proxy that enforces least-privilege YAML policies on.
+- [agntor/mcp](https://github.com/agntor/mcp): Agent discovery and certification with a trust and payment rail: identity verification, escrow, settlement and reputation management.
+- [AIM-Intelligence/AIM-Guard-MCP](https://github.com/AIM-Intelligence/AIM-MCP): Security-focused safety guidelines and content analysis for AI agents.
+- [AIops-tools/Compliance-AIops](https://github.com/AIops-tools/Compliance-AIops): ![AIops-tools/Compliance-AIops MCP server](https://glama.ai/mcp/servers/AIops-tools/Compliance-AIops) - Turn other AIops tools' audit.
+- [AIops-tools/Firewall-AIops](https://github.com/AIops-tools/Firewall-AIops): ![AIops-tools/Firewall-AIops MCP server](https://glama.ai/mcp/servers/AIops-tools/Firewall-AIops) - Governed OPNsense + pfSense firewall.
+- [airblackbox/air-blackbox-mcp](https://github.com/airblackbox/air-blackbox-mcp): ![air-blackbox-mcp MCP server](https://glama.ai/mcp/servers/@airblackbox/air-blackbox-mcp) - EU AI Act compliance scanner for Python AI.
+
+### Official Specs, Papers & Learning Resources
+- [A Survey of AI Agent Protocols](https://arxiv.org/pdf/2504.16736): Academic paper surveying existing LLM agent communication protocols (including the category A2A falls into), classifying them, analyzing.
+- [A2A and MCP Tutorial](https://github.com/Tsadoq/a2a-mcp-tutorial): by @Tsadoq ![Stars](https://github.com/Tsadoq/a2a-mcp-tutorial) - A tutorial on how to use Model Context Protocol by Anthropic and.
+- [A2A Extensions (Topic)](https://a2a-protocol.org/latest/topics/extensions): Official documentation of A2A v1.0's first-class extension mechanism: agents declare extensions in the Agent Card, clients opt in via the.
+- [A2A Research Workbook](https://coordinagent.org/research): A sourced, regularly updated reference on the A2A protocol: releases and specification changes, SDKs, registries, companies and payments.
+- [A2A v1.0: A Builder's Guide, Part 1 — Discovery, Tasks, and Clients](https://aaif.io/blog/a2a-v1-0-a-builder-s-guide-part-1-discovery-tasks-and-clients): August 2026 technical builder's guide published on the Agentic AI Foundation blog (by Rohit Ghumare): walks through A2A v1.0's Agent Card.
+- [A2A v1.0: A Builder's Guide, Part 2 — Migration, Security, and Production](https://aaif.io/blog/a2a-v1-0-a-builder-s-guide-part-2-migration-security-and-production): September 2026 second installment of the Agentic AI Foundation builder's guide (by Rohit Ghumare): covers the v1.0 breaking wire changes.
+- [a2a-inspector](https://github.com/a2aproject/a2a-inspector): by @a2aproject ![Stars](https://github.com/a2aproject/a2a-inspector) - Official browser-based inspector, debugger, and validator for A2A.
+- [A2A: The Agent2Agent Protocol (DeepLearning.AI Short Course)](https://deeplearning.ai/courses/a2a-the-agent2agent-protocol): Official free short course by Google Cloud, IBM Research, and DeepLearning.AI (published February 2026). Learn to make agents.
+- [A2ABreak: Systematic Security Analysis of the A2A Protocol](https://arxiv.org/abs/2609.10871): September/October 2026 academic paper (cs.CR, Purdue University) presenting the first systematic security analysis of A2A. Uses.
+- [a2aproject.github.io/A2A](https://a2aproject.github.io/A2A): ⭐ Official GitHub: github.com/a2aproject/A2A | Multilingual Docs (EN/ZH/JA): agent2agent.ren.
+- [Academic Commercialization Agent](https://github.com/shuxiachai/academic-commercialization-agent): Multi-agent CrewAI pipeline that turns a research paper or topic into a cited commercialization screening report (technology readiness.
+- [academic-humanizer](https://github.com/AIScientists-Dev/academic-humanizer): Strip AI-writing tells from papers and grant proposals (NSF/NIH), while keeping scholarly voice and tying claims to evidence. A skill for.
+- [Agent Gateway Guide](https://github.com/ai-gateways/agent-gateway): by @ai-gateways ![Stars](https://github.com/ai-gateways/agent-gateway) - Guide to gateways for A2A traffic: how a gateway handles an A2A.
+- [Agent Plugins](https://github.com/agentplugins/agent-plugins-spec): by @agentplugins ![Stars](https://github.com/agentplugins/agent-plugins-spec) - Open, vendor-neutral specification for packaging Agent.
+- [Agent Plugins package your skills, tools, and more](https://developers.googleblog.com/agent-plugins-package-your-skills-tools-and-more): Official August 2026 Google Developers Blog post announcing Agent Plugins 1.0.0, a vendor-neutral specification backed by Google, Amazon.

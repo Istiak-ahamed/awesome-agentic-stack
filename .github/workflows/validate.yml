@@ -1,0 +1,45 @@
+name: Validate Awesome Agentic Stack
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "scripts/**"
+      - "README.md"
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "scripts/**"
+  schedule:
+    # Weekly link-health check every Monday at 04:00 UTC
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate schema and duplicates
+        run: python scripts/validate.py --skip-network
+
+      - name: Run live link check (scheduled or manual)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python scripts/validate.py --max-workers 20 --timeout 10 --dry-run
+
+      - name: Verify generated README and docs are up to date
+        run: |
+          python scripts/build_readme.py
+          git diff --exit-code README.md llms.txt docs/index.html docs/sitemap.xml || (echo "Generated files are out of sync with data/entries.json. Run: python scripts/build_readme.py" && exit 1)
