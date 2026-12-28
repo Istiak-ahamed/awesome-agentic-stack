@@ -2,7 +2,7 @@
 
 > A curated, auto-validated directory of **MCP servers**, **A2A protocols**, **AI agent frameworks**, **free LLM APIs**, **eval harnesses**, and **agent security** resources.
 
-![Entries](https://img.shields.io/badge/entries-937-0f172a?style=flat-square&labelColor=1e293b) ![Categories](https://img.shields.io/badge/categories-9-0f172a?style=flat-square&labelColor=1e293b) ![License](https://img.shields.io/badge/license-MIT-0f172a?style=flat-square&labelColor=1e293b) [![Auto-Validation](https://img.shields.io/github/actions/workflow/status/Istiak-ahamed/awesome-agentic-stack/validate.yml?style=flat-square&label=validation&labelColor=1e293b&color=0f172a)](https://github.com/Istiak-ahamed/awesome-agentic-stack/actions/workflows/validate.yml) ![Last Updated](https://img.shields.io/badge/updated-2026--12--28-0f172a?style=flat-square&labelColor=1e293b)
+![Entries](https://img.shields.io/badge/entries-938-0f172a?style=flat-square&labelColor=1e293b) ![Categories](https://img.shields.io/badge/categories-9-0f172a?style=flat-square&labelColor=1e293b) ![License](https://img.shields.io/badge/license-MIT-0f172a?style=flat-square&labelColor=1e293b) [![Auto-Validation](https://img.shields.io/github/actions/workflow/status/Istiak-ahamed/awesome-agentic-stack/validate.yml?style=flat-square&label=validation&labelColor=1e293b&color=0f172a)](https://github.com/Istiak-ahamed/awesome-agentic-stack/actions/workflows/validate.yml) ![Last Updated](https://img.shields.io/badge/updated-2026--12--28-0f172a?style=flat-square&labelColor=1e293b)
 
 **Browse interactively:** [https://istiak-ahamed.github.io/awesome-agentic-stack](https://istiak-ahamed.github.io/awesome-agentic-stack/) · **Machine-readable:** [`data/entries.json`](data/entries.json) · [`llms.txt`](llms.txt) · **Submit a resource:** [Contribution Guide](CONTRIBUTING.md) or [Submission Form](https://github.com/Istiak-ahamed/awesome-agentic-stack/issues/new?template=submit-resource.yml)
 
@@ -19,7 +19,7 @@
 | 5 | [Agent-to-Agent (A2A) & Multi-Agent Protocols](#agent-to-agent-a2a--multi-agent-protocols) | 64 |
 | 6 | [Agent Frameworks & Orchestration](#agent-frameworks--orchestration) | 118 |
 | 7 | [Evaluation, Benchmarks & Observability](#evaluation-benchmarks--observability) | 88 |
-| 8 | [Agent Security, Guardrails & Red-Teaming](#agent-security-guardrails--red-teaming) | 74 |
+| 8 | [Agent Security, Guardrails & Red-Teaming](#agent-security-guardrails--red-teaming) | 75 |
 | 9 | [Official Specs, Papers & Learning Resources](#official-specs-papers--learning-resources) | 75 |
 
 - [Frequently Asked Questions](#frequently-asked-questions)
@@ -865,7 +865,7 @@ _Agent eval harnesses, task benchmarks, OpenTelemetry tracing, and prompt regres
 
 ## Agent Security, Guardrails & Red-Teaming
 
-_Prompt-injection benchmarks, runtime guardrails, sandboxing, OWASP Agentic security guides, and OAuth 2.1 specs._ (74 entries)
+_Prompt-injection benchmarks, runtime guardrails, sandboxing, OWASP Agentic security guides, and OAuth 2.1 specs._ (75 entries)
 
 | Resource | Description | Tags |
 |---|---|---|
@@ -940,6 +940,7 @@ _Prompt-injection benchmarks, runtime guardrails, sandboxing, OWASP Agentic secu
 | [teodorofodocrispin-cmyk/trustboost-pii-sanitizer](https://github.com/teodorofodocrispin-cmyk/trustboost-api) | ![trustboost-pii-sanitizer MCP server](https://glama.ai/mcp/servers/teodorofodocrispin-cmyk/trustboost-api) - Redacts emails, phone. | `mcp` `security` |
 | [tomasztarlowski/mcpshield](https://github.com/tomasztarlowski/mcpshield) | ![tomasztarlowski/mcpshield MCP server](https://glama.ai/mcp/servers/tomasztarlowski/mcpshield) - MCP tool-poisoning and prompt-injection. | `mcp` `security` |
 | [tunahanaliozturk/derbent](https://github.com/tunahanaliozturk/derbent) | ![tunahanaliozturk/derbent MCP server](https://glama.ai/mcp/servers/tunahanaliozturk/derbent) - One local gate for Claude Code, Codex. | `mcp` `local` `security` |
+| [TxGuard](https://github.com/idioma/txguard) | Pre-sign firewall for AI agent wallets: simulates unsigned EVM/Solana transactions and EIP-712 signatures, returns ALLOW/WARN/BLOCK. | `mcp` `x402` `security` `transaction-simulation` |
 | [ucsandman/DashClaw](https://github.com/ucsandman/DashClaw) | ![ucsandman/DashClaw MCP server](https://glama.ai/mcp/servers/ucsandman/DashClaw) - Fail-closed approval layer for unattended agent runs. | `mcp` `security` |
 | [vinaybhosle/agentstamp](https://github.com/vinaybhosle/agentstamp) | ![vinaybhosle/agentstamp MCP server](https://glama.ai/mcp/servers/vinaybhosle/agentstamp) - Trust intelligence for AI agents: identity. | `mcp` `security` |
 | [XAGI-Lab/melra](https://github.com/XAGI-Lab/melra) | ![XAGI-Lab/melra MCP server](https://glama.ai/mcp/servers/XAGI-Lab/melra) - Local execution runtime for MCP agents with policy rechecks. | `mcp` `local` `security` |
