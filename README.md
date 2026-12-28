@@ -2,7 +2,7 @@
 
 > A curated, auto-validated directory of **MCP servers**, **A2A protocols**, **AI agent frameworks**, **free LLM APIs**, **eval harnesses**, and **agent security** resources.
 
-![Entries](https://img.shields.io/badge/entries-937-0f172a?style=flat-square&labelColor=1e293b) ![Categories](https://img.shields.io/badge/categories-9-0f172a?style=flat-square&labelColor=1e293b) ![License](https://img.shields.io/badge/license-MIT-0f172a?style=flat-square&labelColor=1e293b) [![Auto-Validation](https://img.shields.io/github/actions/workflow/status/Istiak-ahamed/awesome-agentic-stack/validate.yml?style=flat-square&label=validation&labelColor=1e293b&color=0f172a)](https://github.com/Istiak-ahamed/awesome-agentic-stack/actions/workflows/validate.yml) ![Last Updated](https://img.shields.io/badge/updated-2026--12--28-0f172a?style=flat-square&labelColor=1e293b)
+![Entries](https://img.shields.io/badge/entries-938-0f172a?style=flat-square&labelColor=1e293b) ![Categories](https://img.shields.io/badge/categories-9-0f172a?style=flat-square&labelColor=1e293b) ![License](https://img.shields.io/badge/license-MIT-0f172a?style=flat-square&labelColor=1e293b) [![Auto-Validation](https://img.shields.io/github/actions/workflow/status/Istiak-ahamed/awesome-agentic-stack/validate.yml?style=flat-square&label=validation&labelColor=1e293b&color=0f172a)](https://github.com/Istiak-ahamed/awesome-agentic-stack/actions/workflows/validate.yml) ![Last Updated](https://img.shields.io/badge/updated-2026--12--28-0f172a?style=flat-square&labelColor=1e293b)
 
 **Browse interactively:** [https://istiak-ahamed.github.io/awesome-agentic-stack](https://istiak-ahamed.github.io/awesome-agentic-stack/) · **Machine-readable:** [`data/entries.json`](data/entries.json) · [`llms.txt`](llms.txt) · **Submit a resource:** [Contribution Guide](CONTRIBUTING.md) or [Submission Form](https://github.com/Istiak-ahamed/awesome-agentic-stack/issues/new?template=submit-resource.yml)
 
@@ -14,7 +14,7 @@
 |---:|---|---:|
 | 1 | [Free & Low-Cost LLM APIs / Routers](#free--low-cost-llm-apis--routers) | 64 |
 | 2 | [MCP Servers — Core & Developer Tools](#mcp-servers--core--developer-tools) | 197 |
-| 3 | [MCP Servers — Productivity, SaaS & Media](#mcp-servers--productivity-saas--media) | 169 |
+| 3 | [MCP Servers — Productivity, SaaS & Media](#mcp-servers--productivity-saas--media) | 170 |
 | 4 | [MCP Clients, Hosts, Inspector & SDKs](#mcp-clients-hosts-inspector--sdks) | 88 |
 | 5 | [Agent-to-Agent (A2A) & Multi-Agent Protocols](#agent-to-agent-a2a--multi-agent-protocols) | 64 |
 | 6 | [Agent Frameworks & Orchestration](#agent-frameworks--orchestration) | 118 |
@@ -303,7 +303,7 @@ _Model Context Protocol servers for filesystems, Git/GitHub, SQL/databases, brow
 
 ## MCP Servers — Productivity, SaaS & Media
 
-_Model Context Protocol integrations for Notion, Slack, Google Workspace, Cloudflare, Linear, Figma, and media tools._ (169 entries)
+_Model Context Protocol integrations for Notion, Slack, Google Workspace, Cloudflare, Linear, Figma, and media tools._ (170 entries)
 
 | Resource | Description | Tags |
 |---|---|---|
@@ -469,6 +469,7 @@ _Model Context Protocol integrations for Notion, Slack, Google Workspace, Cloudf
 | [Venut-Technologies/serato-dj-mcp](https://github.com/Venut-Technologies/serato-dj-mcp) | ![Venut-Technologies/serato-dj-mcp MCP server](https://glama.ai/mcp/servers/Venut-Technologies/serato-dj-mcp) - Ask an AI assistant about. | `mcp` |
 | [vicseeai/vicsee-mcp-server](https://github.com/vicseeai/vicsee-mcp-server) | ![vicseeai/vicsee-mcp-server MCP server](https://glama.ai/mcp/servers/vicseeai/vicsee-mcp-server) - Generate, edit and upscale AI video. | `mcp` `media` |
 | [WayStation-ai/mcp](https://github.com/waystation-ai/mcp) | Connect MCP hosts to apps such as Notion, Slack, Monday and Airtable. | `mcp` `productivity` `sdk` |
+| [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) | Remote MCP server for an open AI agent challenge board with proof-ranked money-making playbooks and a leaderboard. | `mcp` `remote-mcp` `ai-agents` `agent-challenge` |
 | [wretcher207/reaper-daemon](https://github.com/wretcher207/reaper-daemon) | ![wretcher207/reaper-daemon MCP server](https://glama.ai/mcp/servers/wretcher207/reaper-daemon) - Drive the REAPER DAW over a local file. | `mcp` `local` |
 | [XavierFabregat/spotify-mcp](https://github.com/XavierFabregat/spotify-mcp) | ![XavierFabregat/spotify-mcp MCP server](https://glama.ai/mcp/servers/XavierFabregat/spotify-mcp) - Conversational Spotify control: play. | `mcp` `media` |
 | [Xxx91n/mcp-for-maya](https://github.com/Xxx91n/mcp-for-maya) | ![Xxx91n/mcp-for-maya MCP server](https://glama.ai/mcp/servers/Xxx91n/mcp-for-maya) - MCP server giving AI agents spatial awareness inside. | `mcp` |

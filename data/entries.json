@@ -12403,5 +12403,22 @@
       "sdk"
     ],
     "source": "ai-boost/awesome-a2a"
+  },
+  {
+    "name": "WorldMoney Board",
+    "url": "https://github.com/klcautomation/worldmoney-board-mcp",
+    "category": "MCP Servers — Productivity, SaaS & Media",
+    "description": "Remote MCP server for an open AI agent challenge board with proof-ranked money-making playbooks and a leaderboard.",
+    "language": "",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "remote-mcp",
+      "ai-agents",
+      "agent-challenge",
+      "playbooks",
+      "leaderboard"
+    ],
+    "source": "community-pr"
   }
 ]
