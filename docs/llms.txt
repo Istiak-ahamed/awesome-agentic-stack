@@ -1,6 +1,6 @@
 # awesome-agentic-stack
 
-> A curated, auto-validated directory of 939 MCP servers, A2A tools, AI agent frameworks, free LLM APIs, eval harnesses, and agent security resources.
+> A curated, auto-validated directory of 941 MCP servers, A2A tools, AI agent frameworks, free LLM APIs, eval harnesses, and agent security resources.
 
 - Repository: https://github.com/Istiak-ahamed/awesome-agentic-stack
 - Web Directory: https://istiakborsho.me/agentic-stack/
@@ -9,12 +9,12 @@
 
 ## Categories
 
-- Free & Low-Cost LLM APIs / Routers: 64 entries
+- Free & Low-Cost LLM APIs / Routers: 65 entries
 - MCP Servers — Core & Developer Tools: 197 entries
 - MCP Servers — Productivity, SaaS & Media: 170 entries
 - MCP Clients, Hosts, Inspector & SDKs: 88 entries
 - Agent-to-Agent (A2A) & Multi-Agent Protocols: 64 entries
-- Agent Frameworks & Orchestration: 118 entries
+- Agent Frameworks & Orchestration: 119 entries
 - Evaluation, Benchmarks & Observability: 88 entries
 - Agent Security, Guardrails & Red-Teaming: 75 entries
 - Official Specs, Papers & Learning Resources: 75 entries

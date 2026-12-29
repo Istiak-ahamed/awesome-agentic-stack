@@ -12435,5 +12435,37 @@
       "playbooks"
     ],
     "source": "community-pr"
+  },
+  {
+    "name": "CinnabarGate",
+    "url": "https://github.com/Istiak-ahamed/CinnabarGate",
+    "category": "Free & Low-Cost LLM APIs / Routers",
+    "description": "Local-first OpenAI & Anthropic LLM gateway: 104 providers, smart routing, failover, AES-256-GCM vault, SQLite analytics, CLI & SDK.",
+    "language": "TypeScript",
+    "license": "MIT",
+    "tags": [
+      "router",
+      "llm",
+      "local",
+      "free-api",
+      "sdk"
+    ],
+    "source": "maintainer-featured",
+    "featured": true
+  },
+  {
+    "name": "ai-helper-that-uses-tools",
+    "url": "https://github.com/Istiak-ahamed/ai-helper-that-uses-tools",
+    "category": "Agent Frameworks & Orchestration",
+    "description": "Lightweight Python CLI tool-calling agent loop built with Gemini API and Pydantic structured schemas.",
+    "language": "Python",
+    "license": "",
+    "tags": [
+      "ai-agents",
+      "python",
+      "pydantic",
+      "cli"
+    ],
+    "source": "maintainer"
   }
 ]

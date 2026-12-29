@@ -2,22 +2,22 @@
 
 > A curated, auto-validated directory of **MCP servers**, **A2A protocols**, **AI agent frameworks**, **free LLM APIs**, **eval harnesses**, and **agent security** resources.
 
-![Entries](https://img.shields.io/badge/entries-939-0f172a?style=flat-square&labelColor=1e293b) ![Categories](https://img.shields.io/badge/categories-9-0f172a?style=flat-square&labelColor=1e293b) ![License](https://img.shields.io/badge/license-MIT-0f172a?style=flat-square&labelColor=1e293b) [![Auto-Validation](https://img.shields.io/github/actions/workflow/status/Istiak-ahamed/awesome-agentic-stack/validate.yml?style=flat-square&label=validation&labelColor=1e293b&color=0f172a)](https://github.com/Istiak-ahamed/awesome-agentic-stack/actions/workflows/validate.yml) ![Last Updated](https://img.shields.io/badge/updated-2026--12--29-0f172a?style=flat-square&labelColor=1e293b)
+![Entries](https://img.shields.io/badge/entries-941-0f172a?style=flat-square&labelColor=1e293b) ![Categories](https://img.shields.io/badge/categories-9-0f172a?style=flat-square&labelColor=1e293b) ![License](https://img.shields.io/badge/license-MIT-0f172a?style=flat-square&labelColor=1e293b) [![Auto-Validation](https://img.shields.io/github/actions/workflow/status/Istiak-ahamed/awesome-agentic-stack/validate.yml?style=flat-square&label=validation&labelColor=1e293b&color=0f172a)](https://github.com/Istiak-ahamed/awesome-agentic-stack/actions/workflows/validate.yml) ![Last Updated](https://img.shields.io/badge/updated-2026--12--29-0f172a?style=flat-square&labelColor=1e293b)
 
 **Browse interactively:** [https://istiakborsho.me/agentic-stack](https://istiakborsho.me/agentic-stack/) · **Machine-readable:** [`data/entries.json`](data/entries.json) · [`llms.txt`](llms.txt) · **Submit a resource:** [Contribution Guide](CONTRIBUTING.md) or [Submission Form](https://github.com/Istiak-ahamed/awesome-agentic-stack/issues/new?template=submit-resource.yml)
 
-`awesome-agentic-stack` is an open-source, auto-validated directory of **939 verified AI agent resources** (audited from 6,055 upstream candidates across 9 architectural layers, with dead links quarantined weekly via GitHub Actions). It covers free LLM APIs and routers, MCP servers, MCP clients/SDKs, A2A multi-agent protocols, agent orchestration frameworks, evaluation and observability harnesses, agent security/guardrails, and official specifications. Browse interactively at [https://istiakborsho.me/agentic-stack/](https://istiakborsho.me/agentic-stack/) or ingest programmatically via [`data/entries.json`](data/entries.json).
+`awesome-agentic-stack` is an open-source, auto-validated directory of **941 verified AI agent resources** (audited from 6,055 upstream candidates across 9 architectural layers, with dead links quarantined weekly via GitHub Actions). It covers free LLM APIs and routers, MCP servers, MCP clients/SDKs, A2A multi-agent protocols, agent orchestration frameworks, evaluation and observability harnesses, agent security/guardrails, and official specifications. Browse interactively at [https://istiakborsho.me/agentic-stack/](https://istiakborsho.me/agentic-stack/) or ingest programmatically via [`data/entries.json`](data/entries.json).
 
 ## Table of Contents
 
 | # | Category | Entries |
 |---:|---|---:|
-| 1 | [Free & Low-Cost LLM APIs / Routers](#free--low-cost-llm-apis--routers) | 64 |
+| 1 | [Free & Low-Cost LLM APIs / Routers](#free--low-cost-llm-apis--routers) | 65 |
 | 2 | [MCP Servers — Core & Developer Tools](#mcp-servers--core--developer-tools) | 197 |
 | 3 | [MCP Servers — Productivity, SaaS & Media](#mcp-servers--productivity-saas--media) | 170 |
 | 4 | [MCP Clients, Hosts, Inspector & SDKs](#mcp-clients-hosts-inspector--sdks) | 88 |
 | 5 | [Agent-to-Agent (A2A) & Multi-Agent Protocols](#agent-to-agent-a2a--multi-agent-protocols) | 64 |
-| 6 | [Agent Frameworks & Orchestration](#agent-frameworks--orchestration) | 118 |
+| 6 | [Agent Frameworks & Orchestration](#agent-frameworks--orchestration) | 119 |
 | 7 | [Evaluation, Benchmarks & Observability](#evaluation-benchmarks--observability) | 88 |
 | 8 | [Agent Security, Guardrails & Red-Teaming](#agent-security-guardrails--red-teaming) | 75 |
 | 9 | [Official Specs, Papers & Learning Resources](#official-specs-papers--learning-resources) | 75 |
@@ -26,9 +26,15 @@
 - [Upstream Sources & Attribution](#upstream-sources--attribution)
 - [Validation & Contributing](#validation--contributing)
 
+## Featured Project
+
+| Project | Category | Description | Tags |
+|---|---|---|---|
+| **[CinnabarGate](https://github.com/Istiak-ahamed/CinnabarGate)** _(Maintainer's Project)_ | Free & Low-Cost LLM APIs / Routers | Local-first OpenAI & Anthropic LLM gateway: 104 providers, smart routing, failover, AES-256-GCM vault, SQLite analytics, CLI & SDK. | `router` `llm` `local` `free-api` |
+
 ## Free & Low-Cost LLM APIs / Routers
 
-_OpenAI-compatible free tiers, unified model routers/gateways, and local inference runtimes._ (64 entries)
+_OpenAI-compatible free tiers, unified model routers/gateways, and local inference runtimes._ (65 entries)
 
 | Resource | Description | Tags |
 |---|---|---|
@@ -48,6 +54,7 @@ _OpenAI-compatible free tiers, unified model routers/gateways, and local inferen
 | [bifrost](https://github.com/maximhq/bifrost) | Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for. | `agent-gateway` `ai-gateway` `ai-governance` `api-gateway` |
 | [BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge) | Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming. | `cpp` `edge-ai` `gguf` `inference` |
 | [candle-vllm](https://github.com/EricLBuehler/candle-vllm) | Efficent platform for inference and serving local LLMs including an OpenAI compatible API server. | `llm` `local` |
+| [CinnabarGate](https://github.com/Istiak-ahamed/CinnabarGate) | Local-first OpenAI & Anthropic LLM gateway: 104 providers, smart routing, failover, AES-256-GCM vault, SQLite analytics, CLI & SDK. | `router` `llm` `local` `free-api` |
 | [ClipCloud](https://clipcloud.cliplabs.top/docs) | Text-to-image generation in 35 styles, prompts in any language, 25 free images a day. | `media` `sdk` |
 | [CliRelay](https://github.com/kittors/CliRelay) | Self-hosted AI gateway for coding CLIs — one OpenAI/Claude/Gemini/Codex-compatible endpoint, with a multi-tenant web console, request. | `ai-gateway` `anthropic` `api-gateway` `claude-code` |
 | [Cloudmersive](https://cloudmersive.com/image-recognition-and-processing-api) | Image captioning, face recognition, NSFW classification. | `media` |
@@ -646,7 +653,7 @@ _A2A protocol SDKs, Agent Cards, discovery specs, and interoperable multi-agent 
 
 ## Agent Frameworks & Orchestration
 
-_Production frameworks and workflow engines for building, routing, and orchestrating autonomous AI agents._ (118 entries)
+_Production frameworks and workflow engines for building, routing, and orchestrating autonomous AI agents._ (119 entries)
 
 | Resource | Description | Tags |
 |---|---|---|
@@ -667,6 +674,7 @@ _Production frameworks and workflow engines for building, routing, and orchestra
 | [Agentset](https://github.com/agentset-ai/agentset) | Open-source production-ready RAG platform with built-in agentic reasoning, hybrid search, and multimodal support. !GitHub Repo stars. | `git` `search` `sdk` |
 | [AgentVerse](https://github.com/openbmb/agentverse) | Provides a flexible framework that simplifies the process of building custom multi-agent environments for LLMs !GitHub Repo stars. | `llm` `git` `sdk` `multi-agent` |
 | [AGiXT](https://github.com/Josh-XT/AGiXT) | Dynamic AI agent automation platform that orchestrates instruction following and complex task management. !GitHub Repo stars. | `git` `sdk` |
+| [ai-helper-that-uses-tools](https://github.com/Istiak-ahamed/ai-helper-that-uses-tools) | Lightweight Python CLI tool-calling agent loop built with Gemini API and Pydantic structured schemas. | `ai-agents` `python` `pydantic` `cli` |
 | [Aider](https://github.com/Aider-AI/aider) | aider is AI pair programming in your terminal !GitHub Repo stars. | `git` |
 | [Ailoy](https://github.com/brekkylab/ailoy) | Open-source agent SDK for Python, Node.js and Rust that gives every agent its own Linux microVM sandbox to install software, run code and. | `sdk` `security` |
 | [amux](https://github.com/mixpeek/amux) | Agent multiplexer for running dozens of parallel Claude Code sessions with a web dashboard, self-healing watchdog, kanban board. | `ai-agents` |

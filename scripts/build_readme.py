@@ -119,6 +119,22 @@ def build_readme(entries: list[dict[str, Any]], sources_data: dict[str, Any], to
     lines.append("- [Validation & Contributing](#validation--contributing)")
     lines.append("")
 
+    # Highlighted Maintainer Projects
+    featured = [e for e in entries if e.get("featured")]
+    if featured:
+        lines.append("## Featured Project")
+        lines.append("")
+        lines.append("| Project | Category | Description | Tags |")
+        lines.append("|---|---|---|---|")
+        for item in featured:
+            name = esc_md_cell(item["name"])
+            url = item["url"]
+            cat_label = esc_md_cell(item["category"])
+            desc = esc_md_cell(item["description"])
+            tags = " ".join(f"`{t}`" for t in item.get("tags", [])[:4])
+            lines.append(f"| **[{name}]({url})** _(Maintainer's Project)_ | {cat_label} | {desc} | {tags} |")
+        lines.append("")
+
     # Category Sections
     for cat in CATEGORIES:
         items = by_cat[cat]
