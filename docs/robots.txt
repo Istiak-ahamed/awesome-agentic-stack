@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://istiakborsho.me/agentic-stack/sitemap.xml

@@ -1,0 +1,194 @@
+[
+  {
+    "name": "BRAINIALL",
+    "url": "https://github.com/fasuizu-br/brainiall-transcription-skill",
+    "category": "Free & Low-Cost LLM APIs / Routers",
+    "description": "PT-BR and Spanish audio transcription with diarization and SRT/VTT.",
+    "language": "",
+    "license": "",
+    "tags": [
+      "media"
+    ],
+    "source": "public-apis/public-apis",
+    "dead_reason": "HTTP 404",
+    "checked_at": "2026-12-28T14:33:21Z"
+  },
+  {
+    "name": "Clarifai",
+    "url": "https://docs.clarifai.com/api-guide/api-overview",
+    "category": "Free & Low-Cost LLM APIs / Routers",
+    "description": "Computer Vision.",
+    "language": "",
+    "license": "",
+    "tags": [
+      "llm-api"
+    ],
+    "source": "public-apis/public-apis",
+    "dead_reason": "DNS_NXDOMAIN",
+    "checked_at": "2026-12-28T14:33:21Z"
+  },
+  {
+    "name": "EXUDE-API",
+    "url": "https://uttesh.com/exude-api",
+    "category": "Free & Low-Cost LLM APIs / Routers",
+    "description": "Used for the primary ways for filtering the stopping, stemming words from the text data.",
+    "language": "",
+    "license": "",
+    "tags": [
+      "llm-api"
+    ],
+    "source": "public-apis/public-apis",
+    "dead_reason": "HTTP 404",
+    "checked_at": "2026-12-28T14:33:21Z"
+  },
+  {
+    "name": "402signalhq/402signal",
+    "url": "https://github.com/402signalhq/402signal",
+    "category": "MCP Servers — Core & Developer Tools",
+    "description": "![402Signal MCP server](https://glama.ai/mcp/servers/402signalhq/402signal) - Checks and validates live x402 payment routes across Base.",
+    "language": "",
+    "license": "",
+    "tags": [
+      "mcp"
+    ],
+    "source": "punkpeye/awesome-mcp-servers",
+    "dead_reason": "HTTP 404",
+    "checked_at": "2026-12-28T14:33:21Z"
+  },
+  {
+    "name": "Nutshell2000/agent-data-tools",
+    "url": "https://github.com/Nutshell2000/agent-data-tools",
+    "category": "MCP Servers — Core & Developer Tools",
+    "description": "![Nutshell2000/agent-data-tools MCP server](https://glama.ai/mcp/servers/Nutshell2000/agent-data-tools) - Glyphcall: one MCP server for.",
+    "language": "TypeScript",
+    "license": "",
+    "tags": [
+      "mcp"
+    ],
+    "source": "punkpeye/awesome-mcp-servers",
+    "dead_reason": "HTTP 404",
+    "checked_at": "2026-12-28T14:33:21Z"
+  },
+  {
+    "name": "reefapi/reefapi-mcp",
+    "url": "https://github.com/reefapi/reefapi-mcp",
+    "category": "MCP Servers — Core & Developer Tools",
+    "description": "![reefapi/reefapi-mcp MCP server](https://glama.ai/mcp/servers/reefapi/reefapi-mcp) - Live web data as clean JSON: search engines, social.",
+    "language": "TypeScript",
+    "license": "",
+    "tags": [
+      "mcp",
+      "search"
+    ],
+    "source": "punkpeye/awesome-mcp-servers",
+    "dead_reason": "HTTP 404",
+    "checked_at": "2026-12-28T14:33:21Z"
+  },
+  {
+    "name": "hanshs474/kavel-mcp",
+    "url": "https://github.com/hanshs474/kavel-mcp",
+    "category": "MCP Servers — Productivity, SaaS & Media",
+    "description": "![hanshs474/kavel-mcp MCP server](https://glama.ai/mcp/servers/@hanshs474/kavel-mcp) - Discover Kavel's AI photo and video generators.",
+    "language": "TypeScript",
+    "license": "",
+    "tags": [
+      "mcp",
+      "media"
+    ],
+    "source": "punkpeye/awesome-mcp-servers",
+    "dead_reason": "HTTP 404",
+    "checked_at": "2026-12-28T14:33:21Z"
+  },
+  {
+    "name": "A2ARegistry",
+    "url": "https://github.com/OyadotAI/A2ARegistry",
+    "category": "Agent-to-Agent (A2A) & Multi-Agent Protocols",
+    "description": "by @OyadotAI ![Stars](https://github.com/OyadotAI/A2ARegistry) - Centralized registry service for discovering and managing A2A agents.",
+    "language": "TypeScript",
+    "license": "",
+    "tags": [
+      "a2a",
+      "git"
+    ],
+    "source": "ai-boost/awesome-a2a",
+    "dead_reason": "HTTP 404",
+    "checked_at": "2026-12-28T14:33:21Z"
+  },
+  {
+    "name": "AgentsMesh",
+    "url": "https://github.com/AgentsMesh/AgentsMesh",
+    "category": "Agent Frameworks & Orchestration",
+    "description": "The AI Agent Workforce Platform. Remote AI workstations (AgentPods) with PTY sandbox + git worktree isolation, multi-agent collaboration.",
+    "language": "TypeScript",
+    "license": "",
+    "tags": [
+      "git",
+      "multi-agent",
+      "security"
+    ],
+    "source": "kyrolabs/awesome-agents",
+    "dead_reason": "HTTP 404",
+    "checked_at": "2026-12-28T14:33:21Z"
+  },
+  {
+    "name": "Dust",
+    "url": "https://github.com/dust-tt/dust",
+    "category": "Agent Frameworks & Orchestration",
+    "description": "Design and Deploy Large Language Model Apps !GitHub Repo stars.",
+    "language": "",
+    "license": "",
+    "tags": [
+      "llm",
+      "git",
+      "sdk"
+    ],
+    "source": "kyrolabs/awesome-agents",
+    "dead_reason": "HTTP 404",
+    "checked_at": "2026-12-28T14:33:21Z"
+  },
+  {
+    "name": "cloudsealed/cloudsealed-mcp",
+    "url": "https://github.com/cloudsealed/cloudsealed-mcp",
+    "category": "Evaluation, Benchmarks & Observability",
+    "description": "![cloudsealed/cloudsealed-mcp MCP server](https://glama.ai/mcp/servers/cloudsealed/cloudsealed-mcp) - Rule-based cloud cost anomaly.",
+    "language": "TypeScript",
+    "license": "",
+    "tags": [
+      "mcp",
+      "observability"
+    ],
+    "source": "punkpeye/awesome-mcp-servers",
+    "dead_reason": "HTTP 404",
+    "checked_at": "2026-12-28T14:33:21Z"
+  },
+  {
+    "name": "Turbo-Puffin/measure-mcp-server",
+    "url": "https://github.com/Turbo-Puffin/measure-mcp-server",
+    "category": "Evaluation, Benchmarks & Observability",
+    "description": "![measure-mcp-server MCP server](https://glama.ai/mcp/servers/@Turbo-Puffin/measure-mcp-server) - Privacy-first web analytics: query.",
+    "language": "TypeScript",
+    "license": "",
+    "tags": [
+      "mcp",
+      "observability"
+    ],
+    "source": "punkpeye/awesome-mcp-servers",
+    "dead_reason": "HTTP 404",
+    "checked_at": "2026-12-28T14:33:21Z"
+  },
+  {
+    "name": "9hannahnine-jpg/arc-gate-mcp",
+    "url": "https://github.com/9hannahnine-jpg/arc-gate-mcp",
+    "category": "Agent Security, Guardrails & Red-Teaming",
+    "description": "![9hannahnine-jpg/arc-gate-mcp MCP server](https://glama.ai/mcp/servers/9hannahnine-jpg/arc-gate-mcp) - Runtime governance for MCP tool.",
+    "language": "TypeScript",
+    "license": "",
+    "tags": [
+      "mcp",
+      "security"
+    ],
+    "source": "punkpeye/awesome-mcp-servers",
+    "dead_reason": "HTTP 404",
+    "checked_at": "2026-12-28T14:33:21Z"
+  }
+]
