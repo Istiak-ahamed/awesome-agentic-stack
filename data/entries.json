@@ -11341,6 +11341,22 @@
     "source": "punkpeye/awesome-mcp-servers"
   },
   {
+    "name": "TxGuard",
+    "url": "https://github.com/idioma/txguard",
+    "category": "Agent Security, Guardrails & Red-Teaming",
+    "description": "Pre-sign firewall for AI agent wallets: simulates unsigned EVM/Solana transactions and EIP-712 signatures, returns ALLOW/WARN/BLOCK.",
+    "language": "JavaScript",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "x402",
+      "security",
+      "transaction-simulation",
+      "evm"
+    ],
+    "source": "community-pr"
+  },
+  {
     "name": "A Survey of AI Agent Protocols",
     "url": "https://arxiv.org/pdf/2504.16736",
     "category": "Official Specs, Papers & Learning Resources",
@@ -12416,8 +12432,7 @@
       "remote-mcp",
       "ai-agents",
       "agent-challenge",
-      "playbooks",
-      "leaderboard"
+      "playbooks"
     ],
     "source": "community-pr"
   }
