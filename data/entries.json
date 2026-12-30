@@ -12467,5 +12467,21 @@
       "cli"
     ],
     "source": "maintainer"
+  },
+  {
+    "name": "Health Vietnam",
+    "url": "https://github.com/healthvietnam/healthvietnam.com",
+    "category": "MCP Servers — Productivity, SaaS & Media",
+    "description": "Keyless Streamable HTTP MCP (healthvietnam.com/mcp, 12 read-only tools) for 60 clinical calculators, 52 quizzes & 134k+ health facilities.",
+    "language": "Markdown",
+    "license": "CC-BY-4.0",
+    "tags": [
+      "mcp",
+      "remote-mcp",
+      "healthcare",
+      "clinical-tools",
+      "open-data"
+    ],
+    "source": "community-pr"
   }
 ]

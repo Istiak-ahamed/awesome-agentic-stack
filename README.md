@@ -2,11 +2,11 @@
 
 > A curated, auto-validated directory of **MCP servers**, **A2A protocols**, **AI agent frameworks**, **free LLM APIs**, **eval harnesses**, and **agent security** resources.
 
-![Entries](https://img.shields.io/badge/entries-941-0f172a?style=flat-square&labelColor=1e293b) ![Categories](https://img.shields.io/badge/categories-9-0f172a?style=flat-square&labelColor=1e293b) ![License](https://img.shields.io/badge/license-MIT-0f172a?style=flat-square&labelColor=1e293b) [![Auto-Validation](https://img.shields.io/github/actions/workflow/status/Istiak-ahamed/awesome-agentic-stack/validate.yml?style=flat-square&label=validation&labelColor=1e293b&color=0f172a)](https://github.com/Istiak-ahamed/awesome-agentic-stack/actions/workflows/validate.yml) ![Last Updated](https://img.shields.io/badge/updated-2026--12--29-0f172a?style=flat-square&labelColor=1e293b)
+![Entries](https://img.shields.io/badge/entries-942-0f172a?style=flat-square&labelColor=1e293b) ![Categories](https://img.shields.io/badge/categories-9-0f172a?style=flat-square&labelColor=1e293b) ![License](https://img.shields.io/badge/license-MIT-0f172a?style=flat-square&labelColor=1e293b) [![Auto-Validation](https://img.shields.io/github/actions/workflow/status/Istiak-ahamed/awesome-agentic-stack/validate.yml?style=flat-square&label=validation&labelColor=1e293b&color=0f172a)](https://github.com/Istiak-ahamed/awesome-agentic-stack/actions/workflows/validate.yml) ![Last Updated](https://img.shields.io/badge/updated-2026--12--30-0f172a?style=flat-square&labelColor=1e293b)
 
 **Browse interactively:** [https://istiakborsho.me/agentic-stack](https://istiakborsho.me/agentic-stack/) · **Machine-readable:** [`data/entries.json`](data/entries.json) · [`llms.txt`](llms.txt) · **Submit a resource:** [Contribution Guide](CONTRIBUTING.md) or [Submission Form](https://github.com/Istiak-ahamed/awesome-agentic-stack/issues/new?template=submit-resource.yml)
 
-`awesome-agentic-stack` is an open-source, auto-validated directory of **941 verified AI agent resources** (audited from 6,055 upstream candidates across 9 architectural layers, with dead links quarantined weekly via GitHub Actions). It covers free LLM APIs and routers, MCP servers, MCP clients/SDKs, A2A multi-agent protocols, agent orchestration frameworks, evaluation and observability harnesses, agent security/guardrails, and official specifications. Browse interactively at [https://istiakborsho.me/agentic-stack/](https://istiakborsho.me/agentic-stack/) or ingest programmatically via [`data/entries.json`](data/entries.json).
+`awesome-agentic-stack` is an open-source, auto-validated directory of **942 verified AI agent resources** (audited from 6,055 upstream candidates across 9 architectural layers, with dead links quarantined weekly via GitHub Actions). It covers free LLM APIs and routers, MCP servers, MCP clients/SDKs, A2A multi-agent protocols, agent orchestration frameworks, evaluation and observability harnesses, agent security/guardrails, and official specifications. Browse interactively at [https://istiakborsho.me/agentic-stack/](https://istiakborsho.me/agentic-stack/) or ingest programmatically via [`data/entries.json`](data/entries.json).
 
 ## Table of Contents
 
@@ -14,7 +14,7 @@
 |---:|---|---:|
 | 1 | [Free & Low-Cost LLM APIs / Routers](#free--low-cost-llm-apis--routers) | 65 |
 | 2 | [MCP Servers — Core & Developer Tools](#mcp-servers--core--developer-tools) | 197 |
-| 3 | [MCP Servers — Productivity, SaaS & Media](#mcp-servers--productivity-saas--media) | 170 |
+| 3 | [MCP Servers — Productivity, SaaS & Media](#mcp-servers--productivity-saas--media) | 171 |
 | 4 | [MCP Clients, Hosts, Inspector & SDKs](#mcp-clients-hosts-inspector--sdks) | 88 |
 | 5 | [Agent-to-Agent (A2A) & Multi-Agent Protocols](#agent-to-agent-a2a--multi-agent-protocols) | 64 |
 | 6 | [Agent Frameworks & Orchestration](#agent-frameworks--orchestration) | 119 |
@@ -310,7 +310,7 @@ _Model Context Protocol servers for filesystems, Git/GitHub, SQL/databases, brow
 
 ## MCP Servers — Productivity, SaaS & Media
 
-_Model Context Protocol integrations for Notion, Slack, Google Workspace, Cloudflare, Linear, Figma, and media tools._ (170 entries)
+_Model Context Protocol integrations for Notion, Slack, Google Workspace, Cloudflare, Linear, Figma, and media tools._ (171 entries)
 
 | Resource | Description | Tags |
 |---|---|---|
@@ -392,6 +392,7 @@ _Model Context Protocol integrations for Notion, Slack, Google Workspace, Cloudf
 | [Hackeatutiempo/mapache](https://github.com/Hackeatutiempo/mapache) | ![Hackeatutiempo/mapache MCP server](https://glama.ai/mcp/servers/Hackeatutiempo/mapache) - Open-source mind maps and whiteboard your. | `mcp` |
 | [haikuotianko/doubao-image-mcp](https://github.com/haikuotianko/doubao-image-mcp) | ![haikuotianko/doubao-image-mcp MCP server](https://glama.ai/mcp/servers/haikuotianko/doubao-image-mcp) - Generate images with Doubao. | `mcp` `media` |
 | [HalidSaglam/saglitzdesign-mcp](https://github.com/HalidSaglam/saglitzdesign-mcp) | ![HalidSaglam/saglitzdesign-mcp MCP server](https://glama.ai/mcp/servers/HalidSaglam/saglitzdesign-mcp) - Offline UI/UX design and. | `mcp` |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Keyless Streamable HTTP MCP (healthvietnam.com/mcp, 12 read-only tools) for 60 clinical calculators, 52 quizzes & 134k+ health facilities. | `mcp` `remote-mcp` `healthcare` `clinical-tools` |
 | [HIIIOCG/Yugodo-Live](https://github.com/HIIIOCG/Yugodo-Live) | ![HIIIOCG/Yugodo-Live MCP server](https://glama.ai/mcp/servers/HIIIOCG/Yugodo-Live) - Drive a real-time 3D VRM avatar window for VTuber. | `mcp` |
 | [hjbaard/SolidWorks-MCP](https://github.com/hjbaard/SolidWorks-MCP) | ![hjbaard/SolidWorks-MCP MCP server](https://glama.ai/mcp/servers/hjbaard/SolidWorks-MCP) - Drive a running SolidWorks from an agent over. | `mcp` |
 | [imgly/codesign](https://github.com/imgly/codesign) | ![imgly/codesign MCP server](https://glama.ai/mcp/servers/imgly/codesign) - Local design engine: create, edit and export branded social. | `mcp` `local` |
@@ -1071,4 +1072,4 @@ This directory aggregates, deduplicates, and validates public open-source refere
 3. Open a pull request or use the [Resource Submission Form](https://github.com/Istiak-ahamed/awesome-agentic-stack/issues/new?template=submit-resource.yml).
 
 ---
-Maintained by [Istiak Ahamed](https://github.com/Istiak-ahamed) · Licensed under [MIT](LICENSE) · Updated `2026-12-29`.
+Maintained by [Istiak Ahamed](https://github.com/Istiak-ahamed) · Licensed under [MIT](LICENSE) · Updated `2026-12-30`.
