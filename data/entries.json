@@ -12467,5 +12467,38 @@
       "cli"
     ],
     "source": "maintainer"
+  },
+  {
+    "name": "MartLLM",
+    "url": "https://github.com/AL-Global-Org/martllm-mcp-local",
+    "category": "MCP Servers — Productivity, SaaS & Media",
+    "description": "Local MCP server for MartLLM: list and price image, video, music and speech models, then run them with one API key.",
+    "language": "JavaScript",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "media",
+      "video",
+      "image-generation",
+      "music",
+      "text-to-speech"
+    ],
+    "source": "community-pr"
+  },
+  {
+    "name": "AI K-Stock Data (aikstockdata)",
+    "url": "https://github.com/na77tech-creator/aikstockdata",
+    "category": "MCP Servers — Productivity, SaaS & Media",
+    "description": "Free prior-day settled closing prices for Korean stocks, plus DART disclosures with exact filing timestamps, via a keyless MCP server.",
+    "language": "JavaScript",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "finance",
+      "stocks",
+      "korea",
+      "dart"
+    ],
+    "source": "community-pr"
   }
 ]
