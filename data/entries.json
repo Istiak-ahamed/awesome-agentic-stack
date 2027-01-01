@@ -12500,5 +12500,61 @@
       "dart"
     ],
     "source": "community-pr"
+  },
+  {
+    "name": "XWatch",
+    "url": "https://github.com/xtarwall/xwatch",
+    "category": "Agent Security, Guardrails & Red-Teaming",
+    "description": "Finds weak spots in an app's code and writes the fix with file and line. CLI, GitHub Action and MCP server for coding agents.",
+    "language": "TypeScript",
+    "license": "AGPL-3.0",
+    "tags": [
+      "security",
+      "mcp",
+      "cli",
+      "code-review"
+    ],
+    "source": "community-pr"
+  },
+  {
+    "name": "XDefend",
+    "url": "https://github.com/xtarwall/xdefend",
+    "category": "Agent Security, Guardrails & Red-Teaming",
+    "description": "Stops known attacks inside your own app before your code runs. Observe by default, block when you choose. Nine languages.",
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "tags": [
+      "security",
+      "guardrails",
+      "self-hosted"
+    ],
+    "source": "community-pr"
+  },
+  {
+    "name": "Frontier Mode",
+    "url": "https://github.com/bhaweshtibrewal/frontier-mode",
+    "category": "Agent Frameworks & Orchestration",
+    "description": "Skill and ten hooks for Claude Code: plan, size each task, brief helper agents, keep limits and save state on disk.",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "tags": [
+      "claude-code",
+      "skills",
+      "orchestration"
+    ],
+    "source": "community-pr"
+  },
+  {
+    "name": "AI Agents by Bhawesh Tibrewal",
+    "url": "https://github.com/bhaweshtibrewal/ai-agents",
+    "category": "Agent Frameworks & Orchestration",
+    "description": "117 agent skills, one for each job in a small company. For Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "tags": [
+      "skills",
+      "agents"
+    ],
+    "source": "community-pr"
   }
 ]
