@@ -1,17 +1,17 @@
 # awesome-agentic-stack
 
-> A curated, auto-validated directory of 941 MCP servers, A2A tools, AI agent frameworks, free LLM APIs, eval harnesses, and agent security resources.
+> A curated, auto-validated directory of 942 MCP servers, A2A tools, AI agent frameworks, free LLM APIs, eval harnesses, and agent security resources.
 
 - Repository: https://github.com/Istiak-ahamed/awesome-agentic-stack
 - Web Directory: https://istiakborsho.me/agentic-stack/
 - Structured JSON: https://github.com/Istiak-ahamed/awesome-agentic-stack/blob/main/data/entries.json
-- Last Updated: 2026-12-29
+- Last Updated: 2027-01-01
 
 ## Categories
 
 - Free & Low-Cost LLM APIs / Routers: 65 entries
 - MCP Servers — Core & Developer Tools: 197 entries
-- MCP Servers — Productivity, SaaS & Media: 170 entries
+- MCP Servers — Productivity, SaaS & Media: 171 entries
 - MCP Clients, Hosts, Inspector & SDKs: 88 entries
 - Agent-to-Agent (A2A) & Multi-Agent Protocols: 64 entries
 - Agent Frameworks & Orchestration: 119 entries
@@ -63,6 +63,7 @@
 - [AceDataCloud/MCPSeedream](https://github.com/AceDataCloud/SeedreamMCP): ![AceDataCloud/MCPSeedream MCP server](https://glama.ai/mcp/servers/AceDataCloud/MCPSeedream) - ByteDance Seedream image generation and.
 - [AETumiApp/aetumi-mcp](https://github.com/AETumiApp/aetumi-mcp): ![AETumiApp/aetumi-mcp MCP server](https://glama.ai/mcp/servers/AETumiApp/aetumi-mcp) - AETumi MCP — gateway for AI coding assistants.
 - [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp): Connect AI assistants to Blender.
+- [AI K-Stock Data (aikstockdata)](https://github.com/na77tech-creator/aikstockdata): Free prior-day settled closing prices for Korean listed stocks, plus DART disclosures with exact filing timestamps, via a keyless MCP server.
 - [AIDataNordic/alexandria-mcp](https://github.com/AIDataNordic/alexandria-mcp): ![AIDataNordic/alexandria-mcp MCP server](https://glama.ai/mcp/servers/AIDataNordic/alexandria-mcp) - Semantic search over classical.
 - [aidc2026ai-melon/aidc-ai-mcp](https://github.com/aidc2026ai-melon/aidc-ai-mcp): ![aidc2026ai-melon/aidc-ai-mcp MCP server](https://glama.ai/mcp/servers/aidc2026ai-melon/aidc-ai-mcp) - Deterministic AI data-center.
 - [albertnahas/icogenie-mcp](https://github.com/albertnahas/icogenie-mcp): ![icogenie-mcp MCP server](https://glama.ai/mcp/servers/@albertnahas/icogenie-mcp) - Generate SVG icons from text descriptions with.
@@ -70,7 +71,6 @@
 - [aliafsahnoudeh/shahnameh-mcp-server](https://github.com/aliafsahnoudeh/shahnameh-mcp-server): Access the Shahnameh (Book of Kings), Ferdowsi's Persian epic poem, including sections, verses and explanations.
 - [ant-dev-lab/nightmarquee-mcp](https://github.com/ant-dev-lab/nightmarquee-mcp): ![ant-dev-lab/nightmarquee-mcp MCP server](https://glama.ai/mcp/servers/ant-dev-lab/nightmarquee-mcp) - Art-directed website prompts as.
 - [arikusi/nakkas](https://github.com/arikusi/nakkas): ![nakkas MCP server](https://glama.ai/mcp/servers/arikusi/nakkas) - SVG art engine controlled through JSON config: CSS keyframe and SMIL.
-- [Armulee/ai-gateway-mcp](https://github.com/Armulee/ai-gateway-mcp): ![Armulee/ai-gateway-mcp MCP server](https://glama.ai/mcp/servers/Armulee/ai-gateway-mcp) - No-markup video, image and speech generation.
 
 ### MCP Clients, Hosts, Inspector & SDKs
 - [12306-mcp](https://github.com/Joooook/12306-mcp): This is a 12306 ticket search server based on the Model Context Protocol (MCP).

@@ -12467,5 +12467,21 @@
       "cli"
     ],
     "source": "maintainer"
+  },
+  {
+    "name": "AI K-Stock Data (aikstockdata)",
+    "url": "https://github.com/na77tech-creator/aikstockdata",
+    "category": "MCP Servers — Productivity, SaaS & Media",
+    "description": "Free prior-day settled closing prices for Korean listed stocks, plus DART disclosures with exact filing timestamps, via a keyless MCP server.",
+    "language": "JavaScript",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "finance",
+      "stocks",
+      "korea",
+      "dart"
+    ],
+    "source": "community-pr"
   }
 ]
