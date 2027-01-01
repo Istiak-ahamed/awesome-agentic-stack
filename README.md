@@ -1072,5 +1072,14 @@ This directory aggregates, deduplicates, and validates public open-source refere
 2. Run `python scripts/validate.py --skip-network` and `python scripts/build_readme.py`.
 3. Open a pull request or use the [Resource Submission Form](https://github.com/Istiak-ahamed/awesome-agentic-stack/issues/new?template=submit-resource.yml).
 
+### Community Contributors
+
+Thanks to the community members who have submitted entries via pull request:
+
+- [@idioma](https://github.com/idioma) — TxGuard ([PR #1](https://github.com/Istiak-ahamed/awesome-agentic-stack/pull/1))
+- [@klcautomation](https://github.com/klcautomation) — WorldMoney Board ([PR #2](https://github.com/Istiak-ahamed/awesome-agentic-stack/pull/2))
+- [@al-global-tech](https://github.com/al-global-tech) — MartLLM ([PR #15](https://github.com/Istiak-ahamed/awesome-agentic-stack/pull/15))
+- [@na77tech-creator](https://github.com/na77tech-creator) — AI K-Stock Data / aikstockdata ([PR #16](https://github.com/Istiak-ahamed/awesome-agentic-stack/pull/16))
+
 ---
 Maintained by [Istiak Ahamed](https://github.com/Istiak-ahamed) · Licensed under [MIT](LICENSE) · Updated `2027-01-01`.
