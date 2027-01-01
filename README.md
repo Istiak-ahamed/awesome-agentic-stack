@@ -2,11 +2,11 @@
 
 > A curated, auto-validated directory of **MCP servers**, **A2A protocols**, **AI agent frameworks**, **free LLM APIs**, **eval harnesses**, and **agent security** resources.
 
-![Entries](https://img.shields.io/badge/entries-943-0f172a?style=flat-square&labelColor=1e293b) ![Categories](https://img.shields.io/badge/categories-9-0f172a?style=flat-square&labelColor=1e293b) ![License](https://img.shields.io/badge/license-MIT-0f172a?style=flat-square&labelColor=1e293b) [![Auto-Validation](https://img.shields.io/github/actions/workflow/status/Istiak-ahamed/awesome-agentic-stack/validate.yml?style=flat-square&label=validation&labelColor=1e293b&color=0f172a)](https://github.com/Istiak-ahamed/awesome-agentic-stack/actions/workflows/validate.yml) ![Last Updated](https://img.shields.io/badge/updated-2027--01--01-0f172a?style=flat-square&labelColor=1e293b)
+![Entries](https://img.shields.io/badge/entries-947-0f172a?style=flat-square&labelColor=1e293b) ![Categories](https://img.shields.io/badge/categories-9-0f172a?style=flat-square&labelColor=1e293b) ![License](https://img.shields.io/badge/license-MIT-0f172a?style=flat-square&labelColor=1e293b) [![Auto-Validation](https://img.shields.io/github/actions/workflow/status/Istiak-ahamed/awesome-agentic-stack/validate.yml?style=flat-square&label=validation&labelColor=1e293b&color=0f172a)](https://github.com/Istiak-ahamed/awesome-agentic-stack/actions/workflows/validate.yml) ![Last Updated](https://img.shields.io/badge/updated-2027--01--01-0f172a?style=flat-square&labelColor=1e293b)
 
 **Browse interactively:** [https://istiakborsho.me/agentic-stack](https://istiakborsho.me/agentic-stack/) · **Machine-readable:** [`data/entries.json`](data/entries.json) · [`llms.txt`](llms.txt) · **Submit a resource:** [Contribution Guide](CONTRIBUTING.md) or [Submission Form](https://github.com/Istiak-ahamed/awesome-agentic-stack/issues/new?template=submit-resource.yml)
 
-`awesome-agentic-stack` is an open-source, auto-validated directory of **943 verified AI agent resources** (audited from 6,055 upstream candidates across 9 architectural layers, with dead links quarantined weekly via GitHub Actions). It covers free LLM APIs and routers, MCP servers, MCP clients/SDKs, A2A multi-agent protocols, agent orchestration frameworks, evaluation and observability harnesses, agent security/guardrails, and official specifications. Browse interactively at [https://istiakborsho.me/agentic-stack/](https://istiakborsho.me/agentic-stack/) or ingest programmatically via [`data/entries.json`](data/entries.json).
+`awesome-agentic-stack` is an open-source, auto-validated directory of **947 verified AI agent resources** (audited from 6,055 upstream candidates across 9 architectural layers, with dead links quarantined weekly via GitHub Actions). It covers free LLM APIs and routers, MCP servers, MCP clients/SDKs, A2A multi-agent protocols, agent orchestration frameworks, evaluation and observability harnesses, agent security/guardrails, and official specifications. Browse interactively at [https://istiakborsho.me/agentic-stack/](https://istiakborsho.me/agentic-stack/) or ingest programmatically via [`data/entries.json`](data/entries.json).
 
 ## Table of Contents
 
@@ -17,9 +17,9 @@
 | 3 | [MCP Servers — Productivity, SaaS & Media](#mcp-servers--productivity-saas--media) | 172 |
 | 4 | [MCP Clients, Hosts, Inspector & SDKs](#mcp-clients-hosts-inspector--sdks) | 88 |
 | 5 | [Agent-to-Agent (A2A) & Multi-Agent Protocols](#agent-to-agent-a2a--multi-agent-protocols) | 64 |
-| 6 | [Agent Frameworks & Orchestration](#agent-frameworks--orchestration) | 119 |
+| 6 | [Agent Frameworks & Orchestration](#agent-frameworks--orchestration) | 121 |
 | 7 | [Evaluation, Benchmarks & Observability](#evaluation-benchmarks--observability) | 88 |
-| 8 | [Agent Security, Guardrails & Red-Teaming](#agent-security-guardrails--red-teaming) | 75 |
+| 8 | [Agent Security, Guardrails & Red-Teaming](#agent-security-guardrails--red-teaming) | 77 |
 | 9 | [Official Specs, Papers & Learning Resources](#official-specs-papers--learning-resources) | 75 |
 
 - [Frequently Asked Questions](#frequently-asked-questions)
@@ -655,7 +655,7 @@ _A2A protocol SDKs, Agent Cards, discovery specs, and interoperable multi-agent 
 
 ## Agent Frameworks & Orchestration
 
-_Production frameworks and workflow engines for building, routing, and orchestrating autonomous AI agents._ (119 entries)
+_Production frameworks and workflow engines for building, routing, and orchestrating autonomous AI agents._ (121 entries)
 
 | Resource | Description | Tags |
 |---|---|---|
@@ -676,6 +676,7 @@ _Production frameworks and workflow engines for building, routing, and orchestra
 | [Agentset](https://github.com/agentset-ai/agentset) | Open-source production-ready RAG platform with built-in agentic reasoning, hybrid search, and multimodal support. !GitHub Repo stars. | `git` `search` `sdk` |
 | [AgentVerse](https://github.com/openbmb/agentverse) | Provides a flexible framework that simplifies the process of building custom multi-agent environments for LLMs !GitHub Repo stars. | `llm` `git` `sdk` `multi-agent` |
 | [AGiXT](https://github.com/Josh-XT/AGiXT) | Dynamic AI agent automation platform that orchestrates instruction following and complex task management. !GitHub Repo stars. | `git` `sdk` |
+| [AI Agents by Bhawesh Tibrewal](https://github.com/bhaweshtibrewal/ai-agents) | 117 agent skills, one for each job in a small company. For Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. | `skills` `agents` |
 | [ai-helper-that-uses-tools](https://github.com/Istiak-ahamed/ai-helper-that-uses-tools) | Lightweight Python CLI tool-calling agent loop built with Gemini API and Pydantic structured schemas. | `ai-agents` `python` `pydantic` `cli` |
 | [Aider](https://github.com/Aider-AI/aider) | aider is AI pair programming in your terminal !GitHub Repo stars. | `git` |
 | [Ailoy](https://github.com/brekkylab/ailoy) | Open-source agent SDK for Python, Node.js and Rust that gives every agent its own Linux microVM sandbox to install software, run code and. | `sdk` `security` |
@@ -705,6 +706,7 @@ _Production frameworks and workflow engines for building, routing, and orchestra
 | [DSPy](https://github.com/stanfordnlp/dspy) | The framework for programming—not prompting—foundation models !GitHub Repo stars. | `git` `sdk` |
 | [e2b](https://github.com/e2b-dev/e2b) | Open-source platform for building & deploying virtual developers’ agents. | `sdk` |
 | [fractal](https://github.com/plasma-ai/fractal) | Hierarchical agent loops with recursive self-organization. !GitHub Repo stars. | `git` |
+| [Frontier Mode](https://github.com/bhaweshtibrewal/frontier-mode) | Skill and ten hooks for Claude Code: plan, size each task, brief helper agents, keep limits and save state on disk. | `claude-code` `skills` `orchestration` |
 | [Frontman](https://github.com/frontman-ai/frontman) | Coding agent that lives in your browser, hooks into your dev server, sees the live DOM, component tree, CSS, routes, and logs, then edits. | `browser` |
 | [function-calling](https://platform.openai.com/docs/guides/gpt/function-calling) | and developers can add customized tools/APIs here. | `ai-agents` |
 | [GPT Pilot](https://github.com/Pythagora-io/gpt-pilot) | GPT Pilot is the core technology for the Pythagora VS Code extension that aims to provide the first real AI developer companion. !GitHub. | `git` |
@@ -876,7 +878,7 @@ _Agent eval harnesses, task benchmarks, OpenTelemetry tracing, and prompt regres
 
 ## Agent Security, Guardrails & Red-Teaming
 
-_Prompt-injection benchmarks, runtime guardrails, sandboxing, OWASP Agentic security guides, and OAuth 2.1 specs._ (75 entries)
+_Prompt-injection benchmarks, runtime guardrails, sandboxing, OWASP Agentic security guides, and OAuth 2.1 specs._ (77 entries)
 
 | Resource | Description | Tags |
 |---|---|---|
@@ -955,6 +957,8 @@ _Prompt-injection benchmarks, runtime guardrails, sandboxing, OWASP Agentic secu
 | [ucsandman/DashClaw](https://github.com/ucsandman/DashClaw) | ![ucsandman/DashClaw MCP server](https://glama.ai/mcp/servers/ucsandman/DashClaw) - Fail-closed approval layer for unattended agent runs. | `mcp` `security` |
 | [vinaybhosle/agentstamp](https://github.com/vinaybhosle/agentstamp) | ![vinaybhosle/agentstamp MCP server](https://glama.ai/mcp/servers/vinaybhosle/agentstamp) - Trust intelligence for AI agents: identity. | `mcp` `security` |
 | [XAGI-Lab/melra](https://github.com/XAGI-Lab/melra) | ![XAGI-Lab/melra MCP server](https://glama.ai/mcp/servers/XAGI-Lab/melra) - Local execution runtime for MCP agents with policy rechecks. | `mcp` `local` `security` |
+| [XDefend](https://github.com/xtarwall/xdefend) | Stops known attacks inside your own app before your code runs. Observe by default, block when you choose. Nine languages. | `security` `guardrails` `self-hosted` |
+| [XWatch](https://github.com/xtarwall/xwatch) | Finds weak spots in an app's code and writes the fix with file and line. CLI, GitHub Action and MCP server for coding agents. | `security` `mcp` `cli` `code-review` |
 
 ## Official Specs, Papers & Learning Resources
 
