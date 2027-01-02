@@ -2,18 +2,18 @@
 
 > A curated, auto-validated directory of **MCP servers**, **A2A protocols**, **AI agent frameworks**, **free LLM APIs**, **eval harnesses**, and **agent security** resources.
 
-![Entries](https://img.shields.io/badge/entries-947-0f172a?style=flat-square&labelColor=1e293b) ![Categories](https://img.shields.io/badge/categories-9-0f172a?style=flat-square&labelColor=1e293b) ![License](https://img.shields.io/badge/license-MIT-0f172a?style=flat-square&labelColor=1e293b) [![Auto-Validation](https://img.shields.io/github/actions/workflow/status/Istiak-ahamed/awesome-agentic-stack/validate.yml?style=flat-square&label=validation&labelColor=1e293b&color=0f172a)](https://github.com/Istiak-ahamed/awesome-agentic-stack/actions/workflows/validate.yml) ![Last Updated](https://img.shields.io/badge/updated-2027--01--01-0f172a?style=flat-square&labelColor=1e293b)
+![Entries](https://img.shields.io/badge/entries-948-0f172a?style=flat-square&labelColor=1e293b) ![Categories](https://img.shields.io/badge/categories-9-0f172a?style=flat-square&labelColor=1e293b) ![License](https://img.shields.io/badge/license-MIT-0f172a?style=flat-square&labelColor=1e293b) [![Auto-Validation](https://img.shields.io/github/actions/workflow/status/Istiak-ahamed/awesome-agentic-stack/validate.yml?style=flat-square&label=validation&labelColor=1e293b&color=0f172a)](https://github.com/Istiak-ahamed/awesome-agentic-stack/actions/workflows/validate.yml) ![Last Updated](https://img.shields.io/badge/updated-2027--01--02-0f172a?style=flat-square&labelColor=1e293b)
 
 **Browse interactively:** [https://istiakborsho.me/agentic-stack](https://istiakborsho.me/agentic-stack/) · **Machine-readable:** [`data/entries.json`](data/entries.json) · [`llms.txt`](llms.txt) · **Submit a resource:** [Contribution Guide](CONTRIBUTING.md) or [Submission Form](https://github.com/Istiak-ahamed/awesome-agentic-stack/issues/new?template=submit-resource.yml)
 
-`awesome-agentic-stack` is an open-source, auto-validated directory of **947 verified AI agent resources** (audited from 6,055 upstream candidates across 9 architectural layers, with dead links quarantined weekly via GitHub Actions). It covers free LLM APIs and routers, MCP servers, MCP clients/SDKs, A2A multi-agent protocols, agent orchestration frameworks, evaluation and observability harnesses, agent security/guardrails, and official specifications. Browse interactively at [https://istiakborsho.me/agentic-stack/](https://istiakborsho.me/agentic-stack/) or ingest programmatically via [`data/entries.json`](data/entries.json).
+`awesome-agentic-stack` is an open-source, auto-validated directory of **948 verified AI agent resources** (audited from 6,055 upstream candidates across 9 architectural layers, with dead links quarantined weekly via GitHub Actions). It covers free LLM APIs and routers, MCP servers, MCP clients/SDKs, A2A multi-agent protocols, agent orchestration frameworks, evaluation and observability harnesses, agent security/guardrails, and official specifications. Browse interactively at [https://istiakborsho.me/agentic-stack/](https://istiakborsho.me/agentic-stack/) or ingest programmatically via [`data/entries.json`](data/entries.json).
 
 ## Table of Contents
 
 | # | Category | Entries |
 |---:|---|---:|
 | 1 | [Free & Low-Cost LLM APIs / Routers](#free--low-cost-llm-apis--routers) | 65 |
-| 2 | [MCP Servers — Core & Developer Tools](#mcp-servers--core--developer-tools) | 197 |
+| 2 | [MCP Servers — Core & Developer Tools](#mcp-servers--core--developer-tools) | 198 |
 | 3 | [MCP Servers — Productivity, SaaS & Media](#mcp-servers--productivity-saas--media) | 172 |
 | 4 | [MCP Clients, Hosts, Inspector & SDKs](#mcp-clients-hosts-inspector--sdks) | 88 |
 | 5 | [Agent-to-Agent (A2A) & Multi-Agent Protocols](#agent-to-agent-a2a--multi-agent-protocols) | 64 |
@@ -106,7 +106,7 @@ _OpenAI-compatible free tiers, unified model routers/gateways, and local inferen
 
 ## MCP Servers — Core & Developer Tools
 
-_Model Context Protocol servers for filesystems, Git/GitHub, SQL/databases, browsers, search, and documentation._ (197 entries)
+_Model Context Protocol servers for filesystems, Git/GitHub, SQL/databases, browsers, search, and documentation._ (198 entries)
 
 | Resource | Description | Tags |
 |---|---|---|
@@ -237,6 +237,7 @@ _Model Context Protocol servers for filesystems, Git/GitHub, SQL/databases, brow
 | [minia2auk/minia2a-mcp](https://github.com/minia2auk/minia2a-mcp) | ![minia2auk/minia2a-mcp MCP server](https://glama.ai/mcp/servers/minia2auk/minia2a-mcp) - Pay-per-call x402 gateway for agent tools. | `mcp` `a2a` `router` |
 | [mirastacklabs-ai/mirastack-redfish-mcp](https://github.com/mirastacklabs-ai/mirastack-redfish-mcp) | ![mirastacklabs-ai/mirastack-redfish-mcp MCP server](https://glama.ai/mcp/servers/mirastacklabs-ai/mirastack-redfish-mcp) - Governed. | `mcp` |
 | [mishan/shotbox](https://github.com/mishan/shotbox) | ![mishan/shotbox MCP server](https://glama.ai/mcp/servers/mishan/shotbox) - Runs real GUI programs in a sealed X11 or Wayland session. | `mcp` |
+| [MOTSELL VPS Catalog MCP](https://github.com/motsell/vps-catalog-mcp) | Local Go stdio MCP server querying public motsell.com/catalog.json for EU KVM NVMe VPS plans and 1/3/6/12-month USD pricing. | `mcp` `vps` `cloud` `infrastructure` |
 | [mrfelfel/taghvim](https://github.com/mrfelfel/taghvim) | ![mrfelfel/taghvim MCP server](https://glama.ai/mcp/servers/mrfelfel/taghvim) - Deterministic date and time reasoning: arithmetic. | `mcp` |
 | [mroops0111/openapi-mcp-gateway](https://github.com/mroops0111/openapi-mcp-gateway) | ![mroops0111/openapi-mcp-gateway MCP server](https://glama.ai/mcp/servers/mroops0111/openapi-mcp-gateway) - Mount multiple OpenAPI specs. | `mcp` `router` `spec` |
 | [Muzaqil555/gemini-pro-mcp](https://github.com/Muzaqil555/gemini-pro-mcp) | ![Muzaqil555/gemini-pro-mcp MCP server](https://glama.ai/mcp/servers/Muzaqil555/gemini-pro-mcp) - Use a Google AI Pro subscription from. | `mcp` |
@@ -1086,4 +1087,4 @@ Thanks to the community members who have submitted entries via pull request:
 - [@na77tech-creator](https://github.com/na77tech-creator) — AI K-Stock Data / aikstockdata ([PR #16](https://github.com/Istiak-ahamed/awesome-agentic-stack/pull/16))
 
 ---
-Maintained by [Istiak Ahamed](https://github.com/Istiak-ahamed) · Licensed under [MIT](LICENSE) · Updated `2027-01-01`.
+Maintained by [Istiak Ahamed](https://github.com/Istiak-ahamed) · Licensed under [MIT](LICENSE) · Updated `2027-01-02`.
