@@ -2,11 +2,11 @@
 
 > A curated, auto-validated directory of **MCP servers**, **A2A protocols**, **AI agent frameworks**, **free LLM APIs**, **eval harnesses**, and **agent security** resources.
 
-![Entries](https://img.shields.io/badge/entries-948-0f172a?style=flat-square&labelColor=1e293b) ![Categories](https://img.shields.io/badge/categories-9-0f172a?style=flat-square&labelColor=1e293b) ![License](https://img.shields.io/badge/license-MIT-0f172a?style=flat-square&labelColor=1e293b) [![Auto-Validation](https://img.shields.io/github/actions/workflow/status/Istiak-ahamed/awesome-agentic-stack/validate.yml?style=flat-square&label=validation&labelColor=1e293b&color=0f172a)](https://github.com/Istiak-ahamed/awesome-agentic-stack/actions/workflows/validate.yml) ![Last Updated](https://img.shields.io/badge/updated-2027--01--02-0f172a?style=flat-square&labelColor=1e293b)
+![Entries](https://img.shields.io/badge/entries-949-0f172a?style=flat-square&labelColor=1e293b) ![Categories](https://img.shields.io/badge/categories-9-0f172a?style=flat-square&labelColor=1e293b) ![License](https://img.shields.io/badge/license-MIT-0f172a?style=flat-square&labelColor=1e293b) [![Auto-Validation](https://img.shields.io/github/actions/workflow/status/Istiak-ahamed/awesome-agentic-stack/validate.yml?style=flat-square&label=validation&labelColor=1e293b&color=0f172a)](https://github.com/Istiak-ahamed/awesome-agentic-stack/actions/workflows/validate.yml) ![Last Updated](https://img.shields.io/badge/updated-2027--01--02-0f172a?style=flat-square&labelColor=1e293b)
 
 **Browse interactively:** [https://istiakborsho.me/agentic-stack](https://istiakborsho.me/agentic-stack/) · **Machine-readable:** [`data/entries.json`](data/entries.json) · [`llms.txt`](llms.txt) · **Submit a resource:** [Contribution Guide](CONTRIBUTING.md) or [Submission Form](https://github.com/Istiak-ahamed/awesome-agentic-stack/issues/new?template=submit-resource.yml)
 
-`awesome-agentic-stack` is an open-source, auto-validated directory of **948 verified AI agent resources** (audited from 6,055 upstream candidates across 9 architectural layers, with dead links quarantined weekly via GitHub Actions). It covers free LLM APIs and routers, MCP servers, MCP clients/SDKs, A2A multi-agent protocols, agent orchestration frameworks, evaluation and observability harnesses, agent security/guardrails, and official specifications. Browse interactively at [https://istiakborsho.me/agentic-stack/](https://istiakborsho.me/agentic-stack/) or ingest programmatically via [`data/entries.json`](data/entries.json).
+`awesome-agentic-stack` is an open-source, auto-validated directory of **949 verified AI agent resources** (audited from 6,055 upstream candidates across 9 architectural layers, with dead links quarantined weekly via GitHub Actions). It covers free LLM APIs and routers, MCP servers, MCP clients/SDKs, A2A multi-agent protocols, agent orchestration frameworks, evaluation and observability harnesses, agent security/guardrails, and official specifications. Browse interactively at [https://istiakborsho.me/agentic-stack/](https://istiakborsho.me/agentic-stack/) or ingest programmatically via [`data/entries.json`](data/entries.json).
 
 ## Table of Contents
 
@@ -14,7 +14,7 @@
 |---:|---|---:|
 | 1 | [Free & Low-Cost LLM APIs / Routers](#free--low-cost-llm-apis--routers) | 65 |
 | 2 | [MCP Servers — Core & Developer Tools](#mcp-servers--core--developer-tools) | 198 |
-| 3 | [MCP Servers — Productivity, SaaS & Media](#mcp-servers--productivity-saas--media) | 172 |
+| 3 | [MCP Servers — Productivity, SaaS & Media](#mcp-servers--productivity-saas--media) | 173 |
 | 4 | [MCP Clients, Hosts, Inspector & SDKs](#mcp-clients-hosts-inspector--sdks) | 88 |
 | 5 | [Agent-to-Agent (A2A) & Multi-Agent Protocols](#agent-to-agent-a2a--multi-agent-protocols) | 64 |
 | 6 | [Agent Frameworks & Orchestration](#agent-frameworks--orchestration) | 121 |
@@ -311,7 +311,7 @@ _Model Context Protocol servers for filesystems, Git/GitHub, SQL/databases, brow
 
 ## MCP Servers — Productivity, SaaS & Media
 
-_Model Context Protocol integrations for Notion, Slack, Google Workspace, Cloudflare, Linear, Figma, and media tools._ (172 entries)
+_Model Context Protocol integrations for Notion, Slack, Google Workspace, Cloudflare, Linear, Figma, and media tools._ (173 entries)
 
 | Resource | Description | Tags |
 |---|---|---|
@@ -397,6 +397,7 @@ _Model Context Protocol integrations for Notion, Slack, Google Workspace, Cloudf
 | [HIIIOCG/Yugodo-Live](https://github.com/HIIIOCG/Yugodo-Live) | ![HIIIOCG/Yugodo-Live MCP server](https://glama.ai/mcp/servers/HIIIOCG/Yugodo-Live) - Drive a real-time 3D VRM avatar window for VTuber. | `mcp` |
 | [hjbaard/SolidWorks-MCP](https://github.com/hjbaard/SolidWorks-MCP) | ![hjbaard/SolidWorks-MCP MCP server](https://glama.ai/mcp/servers/hjbaard/SolidWorks-MCP) - Drive a running SolidWorks from an agent over. | `mcp` |
 | [imgly/codesign](https://github.com/imgly/codesign) | ![imgly/codesign MCP server](https://glama.ai/mcp/servers/imgly/codesign) - Local design engine: create, edit and export branded social. | `mcp` `local` |
+| [Improvado MCP](https://github.com/tekliner/improvado-mcp) | Hosted OAuth MCP server for querying connected ad campaign and web analytics data. Requires an Improvado account. | `mcp` `remote-mcp` `analytics` `oauth` |
 | [j-east/pixel-surgeon-mcp](https://github.com/j-east/pixel-surgeon-mcp) | ![j-east/pixel-surgeon-mcp MCP server](https://glama.ai/mcp/servers/j-east/pixel-surgeon-mcp) - Image and video generation, editing and. | `mcp` `media` |
 | [JackLuciano/claude-bridge-blender](https://github.com/JackLuciano/claude-bridge-blender) | ![JackLuciano/claude-bridge-blender MCP server](https://glama.ai/mcp/servers/JackLuciano/claude-bridge-blender) - Drive a live Blender. | `mcp` |
 | [JasmyLab-JANCTION/janction-render](https://github.com/JasmyLab-JANCTION/janction-render) | ![JasmyLab-JANCTION/janction-render MCP server](https://glama.ai/mcp/servers/JasmyLab-JANCTION/janction-render) - Render Blender scenes. | `mcp` |

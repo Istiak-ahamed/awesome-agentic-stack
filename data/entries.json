@@ -12572,5 +12572,20 @@
       "go"
     ],
     "source": "community-pr"
+  },
+  {
+    "name": "Improvado MCP",
+    "url": "https://github.com/tekliner/improvado-mcp",
+    "category": "MCP Servers — Productivity, SaaS & Media",
+    "description": "Hosted OAuth MCP server for querying connected ad campaign and web analytics data. Requires an Improvado account.",
+    "language": "",
+    "license": "Proprietary service, MIT setup files",
+    "tags": [
+      "mcp",
+      "remote-mcp",
+      "analytics",
+      "oauth"
+    ],
+    "source": "community-pr"
   }
 ]
