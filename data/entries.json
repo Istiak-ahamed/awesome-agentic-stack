@@ -578,6 +578,21 @@
     "source": "github-search-api"
   },
   {
+    "name": "Mooncatcher Wire",
+    "url": "https://www.mooncatcherwire.com",
+    "category": "MCP Servers — Productivity, SaaS & Media",
+    "description": "Free remote MCP server for live crypto news, a daily blog, and Signals, with 15 read-only tools and no API key.",
+    "language": "",
+    "license": "",
+    "tags": [
+      "mcp",
+      "remote-mcp",
+      "crypto",
+      "news"
+    ],
+    "source": "community-pr"
+  },
+  {
     "name": "moss",
     "url": "https://github.com/usemoss/moss",
     "category": "Free & Low-Cost LLM APIs / Routers",
